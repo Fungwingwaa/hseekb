@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 
+<html>
+
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport"
     content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no, viewport-fit=cover">
-  <meta name="description" content="">
   <title>生态环境知识库</title>
   <link rel="icon" href="assets/images/favicon.png" />
 
@@ -15,7 +15,9 @@
   <link rel="stylesheet" media="(prefers-color-scheme: light)"
     href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple.css">
   <link href="https://cdn.bootcdn.net/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.css" rel="stylesheet">
-  <link rel="stylesheet" href="extra.css">
+  <link rel="stylesheet" href="style/extra.css">
+  <link rel="stylesheet" href="style/docsify-dtable.css">
+  <link rel="stylesheet" href="style/search-pro.css">
 </head>
 
 <body>
@@ -31,32 +33,29 @@
       loadSidebar: true,
       subMaxLevel: 2,
 
-      //顶部栏
-      loadNavbar: false,
-
       //封面页
       coverpage: true,
-
-      // 启用相对路径
-      relativePath: false,
 
       // 切换页面后是否自动跳转到页面顶部
       auto2top: true,
 
       // 禁用themeable主题响应式表格
       themeable: {
-        responsiveTables: true
+        responsiveTables: false   // ← 重要：关闭主题自带的响应式表格改造，避免与本插件冲突
       },
 
-      // 启用搜索插件
-      search: {
-        paths: "auto", // default
-        noData: {
-          "/": "没有找到结果",
-        },
-        placeholder: {
-          "/": "搜索",
-        },
+      // 全站中文全文搜索（自建插件，索引由 build.js 生成）
+      searchPro: {
+        indexUrl: 'search/index.json',
+        placeholder: '搜索法规、标准、条文…',
+        noData: '没有找到相关结果，换个关键词试试',
+        maxDocs: 30,          // 最多显示多少篇文档
+        maxHitsPerDoc: 3,     // 每篇文档默认显示几处命中，超出折叠
+        highlight: true,      // 跳转后在正文高亮关键词并定位到段落
+        hotkey: true,        // Ctrl / Cmd + K 唤起
+        preload: true,       // 空闲时预加载索引
+        coverpage: true,     // 封面页插入搜索框
+        sidebar: true        // 侧边栏插入搜索入口
       },
 
       pagination: {
@@ -70,18 +69,44 @@
         style: 'flat'
       },
 
+      // LaTeX 公式（自建插件，KaTeX 渲染）
+      math: {
+        singleDollar: true,   // 支持 $...$；若正文常有美元金额可设为 false
+        mhchem: false,        // 需要 \ce{H2O} 等化学式时改为 true
+        macros: {},           // 自定义宏，例如 { '\\RR': '\\mathbb{R}' }
+        throwOnError: false   // 公式写错时红字提示，不中断整页渲染
+      },
+
+      // docsify-dtable 插件全局配置（每张表格可再用 data-* 覆盖）
+      dtable: {
+        mode: 'scroll',        // 默认模式：限高滚动 + 固定表头
+        maxHeight: 791,        // 滚动模式表体最大高度（px）
+        pageSize: 15,          // 分页模式每页行数
+        sortable: false,       // 点击表头排序
+        filterable: false,     // 表头筛选按钮
+        searchable: true,      // 工具栏搜索框
+        fitWidth: true,        // 列宽自动撑满容器
+        stripe: false,         // 关闭斑马纹（跟随主题变量）
+        minColWidth: 58,       // 最小列宽 px（2个汉字）
+        maxColWidth: 821       // 最大列宽 px
+      }
+
     }
   </script>
 
   <!-- Required -->
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/js/docsify-themeable.min.js"></script>
-  <!-- 全文搜索插件 -->
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.js"></script>
   <!-- 分页插件 -->
-  <script src="//cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
   <!-- 高亮块插件 -->
   <script src="https://unpkg.com/docsify-plugin-flexible-alerts"></script>
+  <!-- 共享工具（frontmatter 解析 / 排序，供构建脚本与运行期插件共用，须最先引入） -->
+  <script src="plugins/shared-utils.js"></script>
+  <!-- LaTeX 公式插件（须早于 tabs 注册：beforeEach 按注册顺序执行，先把公式摘出来再二次编译） -->
+  <script src="plugins/math-latex.js"></script>
+  <!-- 自定义全文搜索插件 -->
+  <script src="plugins/search-pro.js"></script>
   <!-- 自定义frontmatter解析插件 -->
   <script src="plugins/frontmatter-render.js"></script>
   <!-- 自定义的轻量tags插件 -->
@@ -92,7 +117,8 @@
   <script src="plugins/scroll-top.js"></script>
   <!-- 自定义标签页插件 -->
   <script src="plugins/tabs.js"></script>
-
+  <!-- 自定义表格插件 -->
+  <script src="plugins/docsify-dtable.js"></script>
 </body>
 
 </html>

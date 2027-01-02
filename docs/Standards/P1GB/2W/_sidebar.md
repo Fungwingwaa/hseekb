@@ -1,0 +1,12 @@
+<!-- docs/_sidebar -->
+
+* [**法规库**](Laws/index)
+* [**标准库**](Standards/index)
+* [**索引**](Others/tags.md)
+---
+**国家标准（水）：**
+
+<!-- sidebar/category.number 水环境国标 -->
+<!-- sidebar/category-content-start -->
+<ul><li><a href="#/Standards/P1GB/2W/GB-3838-2002" title="地表水环境质量标准（GB 3838—2002）">GB 3838—2002</a></li><li><a href="#/Standards/P1GB/2W/GB-3838.1-2026" title="饮用水水源地水环境质量标准（GB 3838.1—2026）">GB 3838.1—2026</a></li><li><a href="#/Standards/P1GB/2W/GB-4287-2026" title="纺织工业水污染物排放标准（GB 4287—2026）">GB 4287—2026</a></li><li><a href="#/Standards/P1GB/2W/GB-13457-2025" title="屠宰及肉类加工工业水污染物排放标准（GB 13457—2025）">GB 13457—2025</a></li><li><a href="#/Standards/P1GB/2W/GB-19821-2025" title="酒类制造业水污染物排放标准（GB 19821—2025）">GB 19821—2025</a></li><li><a href="#/Standards/P1GB/2W/GB-46817-2025" title="食品加工制造业水污染物排放标准（GB 46817—2025）">GB 46817—2025</a></li><li><a href="#/Standards/P1GB/2W/GB-21523-2024" title="农药工业水污染物排放标准（GB 21523—2024）">GB 21523—2024</a></li><li><a href="#/Standards/P1GB/2W/GB-39731-2020" title="电子工业水污染物排放标准（GB 39731—2020）">GB 39731—2020</a></li><li><a href="#/Standards/P1GB/2W/GB-31572-2015" title="合成树脂工业污染物排放标准（GB 31572—2015）">GB 31572—2015</a></li><li><a href="#/Standards/P1GB/2W/GB-31573-2015" title="无机化学工业污染物排放标准（GB 31573—2015）">GB 31573—2015</a></li><li><a href="#/Standards/P1GB/2W/GB-30486-2013" title="制革及毛皮加工工业水污染物排放标准（GB 30486—2013）">GB 30486—2013</a></li><li><a href="#/Standards/P1GB/2W/GB-26877-2011" title="汽车维修业水污染物排放标准（GB 26877—2011）">GB 26877—2011</a></li><li><a href="#/Standards/P1GB/2W/GB-27632-2011" title="橡胶制品工业污染物排放标准（GB 27632—2011）">GB 27632—2011</a></li><li><a href="#/Standards/P1GB/2W/GB-26131-2010" title="硝酸工业污染物排放标准（GB 26131—2010）">GB 26131—2010</a></li><li><a href="#/Standards/P1GB/2W/GB-26132-2010" title="硫酸工业污染物排放标准（GB 26132—2010）">GB 26132—2010</a></li><li><a href="#/Standards/P1GB/2W/GB-21900-2008" title="电镀污染物排放标准（GB 21900—2008）">GB 21900—2008</a></li><li><a href="#/Standards/P1GB/2W/GB-21902-2008" title="合成革与人造革工业污染物排放标准（GB 21902—2008）">GB 21902—2008</a></li><li><a href="#/Standards/P1GB/2W/GB-18466-2005" title="医疗机构水污染物排放标准（GB 18466—2005）">GB 18466—2005</a></li><li><a href="#/Standards/P1GB/2W/GB-18918-2002" title="城镇污水处理厂污染物排放标准（GB 18918—2002）">GB 18918—2002</a></li><li><a href="#/Standards/P1GB/2W/GB-18596-2001" title="畜禽养殖业污染物排放标准（GB 18596—2001）">GB 18596—2001</a></li><li><a href="#/Standards/P1GB/2W/GB-8978-1996" title="污水综合排放标准（GB 8978—1996）">GB 8978—1996</a></li></ul>
+<!-- sidebar/category-content-end -->

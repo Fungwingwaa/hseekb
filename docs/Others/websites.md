@@ -58,6 +58,7 @@ title: 导航
 
 ### <i class="bi bi-three-dots"></i> 其他
 
+- [国家温室气体排放因子数据库](https://data.ncsc.org.cn/factories/index)
 - [气象实况](http://data.cma.cn/dataGis/static/gridgis/#/pcindex)
 - [全国认证认可信息公共服务平台](http://cx.cnca.cn/CertECloud/index/index/page)
 - [广东质量信息公示平台](http://amr.gd.gov.cn/gdzj-qp/)

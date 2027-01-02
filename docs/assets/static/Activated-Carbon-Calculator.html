@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>活性炭吸附工艺计算器</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        .header {
+            background-color: #3ca978;
+            color: white;
+            padding: 20px 0;
+            margin-bottom: 30px;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .calculator-card {
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            border: none;
+        }
+
+        .card-header {
+            background-color: #3ca978;
+            color: white;
+            border-radius: 10px 10px 0 0 !important;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background-color: #3ca978;
+            border-color: #3ca978;
+        }
+
+        .btn-primary:hover {
+            background-color: #43bc85;
+            border-color: #43bc85;
+        }
+
+        .form-label {
+            font-weight: 500;
+        }
+
+        .result-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border: none;
+        }
+
+        .formula-card {
+            background-color: #f8f9fa;
+            border-left: 5px solid #6c757d;
+        }
+
+        .nav-tabs .nav-link.active {
+            background-color: #10b98124;
+            color: #18794e;
+            border-color: #10b98124;
+        }
+
+        .nav-tabs .nav-link {
+            color: #3ca978;
+        }
+
+        .tab-content {
+            padding: 20px;
+            border-left: 1px solid #dee2e6;
+            border-right: 1px solid #dee2e6;
+            border-bottom: 1px solid #dee2e6;
+            border-radius: 0 0 5px 5px;
+            background-color: white;
+        }
+
+        .parameter-info {
+            font-size: 0.8rem;
+            color: #6c757d;
+            margin-top: 5px;
+        }
+
+        .pre-treatment-group {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .tank-size-option {
+            display: block;
+            padding: 0.5em;
+            border-radius: 0.25rem;
+            margin-bottom: 5px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .regeneration-group {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .result-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .result-item:last-child {
+            border-bottom: none;
+        }
+
+        .result-value {
+            font-weight: bold;
+            color: #18794e;
+        }
+
+        .result-group {
+            background-color: white;
+            border-radius: 8px;
+            padding: 0;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+        }
+
+        .result-group-title {
+            padding: 12px 15px;
+            background-color: #10b98124;
+            border-bottom: 1px solid #d1e7dd;
+            font-weight: 600;
+            border-radius: 8px 8px 0 0;
+            color: #18794e;
+        }
+
+        .footer-note {
+            font-size: 0.85rem;
+            color: #6c757d;
+            text-align: center;
+            padding: 10px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: #e9f7ef;
+            color: #3ca978;
+        }
+
+        .accordion-button:focus {
+            box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25);
+        }
+
+        .col-md-6 {
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header text-center">
+        <div class="container">
+            <h1><i class="bi bi-calculator me-2"></i>活性炭吸附工艺计算器</h1>
+            <p class="lead" style="font-size: 1rem;">基于江门市2025年大气污染防控工作要求制作</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <div class="calculator-card card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="bi bi-input-cursor-text me-2"></i>计算参数输入</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="nav nav-tabs mb-4" id="myTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="basic-tab" data-bs-toggle="tab"
+                                    data-bs-target="#basic" type="button" role="tab" aria-controls="basic"
+                                    aria-selected="true"><i class="bi bi-sliders me-1"></i>基本参数</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="advanced-tab" data-bs-toggle="tab"
+                                    data-bs-target="#advanced" type="button" role="tab" aria-controls="advanced"
+                                    aria-selected="false"><i class="bi bi-gear me-1"></i>高级参数</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="cost-tab" data-bs-toggle="tab" data-bs-target="#cost"
+                                    type="button" role="tab" aria-controls="cost" aria-selected="false"><i
+                                        class="bi bi-cash-coin me-1"></i>成本参数</button>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="myTabContent">
+                            <div class="tab-pane fade show active" id="basic" role="tabpanel"
+                                aria-labelledby="basic-tab">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="airflow" class="form-label">废气风量
+                                            (m³/h)</label>
+                                        <input type="number" class="form-control" id="airflow" value="20000">
+                                        <div class="parameter-info">一般小于30000m³/h，超过可考虑多箱并联</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="inletConcentration" class="form-label">进口VOCs浓度 (mg/m³)</label>
+                                        <input type="number" class="form-control" id="inletConcentration" value="300">
+                                        <div class="parameter-info">一般在300mg/m³左右，不超过600mg/m³</div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="carbonType" class="form-label">活性炭类型</label>
+                                        <select class="form-select" id="carbonType">
+                                            <option value="honeycomb">蜂窝活性炭</option>
+                                            <option value="granular">颗粒活性炭</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="operationTime" class="form-label">每日运行时间 (小时/天)</label>
+                                        <input type="number" class="form-control" id="operationTime" value="8">
+                                    </div>
+                                </div>
+                                <div class="pre-treatment-group">
+                                    <div class="form-check form-switch mb-3">
+                                        <input class="form-check-input" type="checkbox" id="hasPreTreatment" checked>
+                                        <label class="form-check-label" for="hasPreTreatment">设置预处理工艺</label>
+                                    </div>
+                                    <div id="preTreatmentParams">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label for="waterChangeFrequency" class="form-label">喷淋系统换水频次</label>
+                                                <select class="form-select" id="waterChangeFrequency">
+                                                    <option value="weekly">每周1次</option>
+                                                    <option value="biweekly">每半月1次</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label for="slagFrequency" class="form-label">捞渣频次</label>
+                                                <select class="form-select" id="slagFrequency">
+                                                    <option value="twice">每天2次</option>
+                                                    <option value="once">每天1次</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="advanced" role="tabpanel" aria-labelledby="advanced-tab">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="iodineValue" class="form-label">活性炭碘值 (mg/g)</label>
+                                        <input type="number" class="form-control" id="iodineValue" value="650">
+                                        <div class="parameter-info">蜂窝≥650，颗粒≥800</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="dynamicAdsorption" class="form-label">动态吸附量 (%)</label>
+                                        <input type="number" class="form-control" id="dynamicAdsorption" value="15">
+                                        <div class="parameter-info">一般取值15%</div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="carbonDensity" class="form-label">活性炭密度 (kg/m³)</label>
+                                        <input type="number" class="form-control" id="carbonDensity" value="350">
+                                        <div class="parameter-info">蜂窝350，颗粒400</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="airVelocity" class="form-label">空塔流速 (m/s)</label>
+                                        <input type="number" step="0.01" class="form-control" id="airVelocity"
+                                            value="1.2">
+                                        <div class="parameter-info">蜂窝≤1.2，颗粒≤0.6</div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="fillingThickness" class="form-label">装填厚度 (mm)</label>
+                                        <input type="number" class="form-control" id="fillingThickness" value="600">
+                                        <div class="parameter-info">蜂窝≥600，颗粒≥300</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="drawerSize" class="form-label">抽屉尺寸 (长×宽 mm)</label>
+                                        <input type="text" class="form-control" id="drawerSize" value="600×500">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="cost" role="tabpanel" aria-labelledby="cost-tab">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="honeycombPrice" class="form-label">蜂窝活性炭采购单价 (元/吨)</label>
+                                        <input type="number" step="0.1" class="form-control" id="honeycombPrice"
+                                            value="13000">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="granularPrice" class="form-label">颗粒活性炭采购单价 (元/吨)</label>
+                                        <input type="number" step="0.1" class="form-control" id="granularPrice"
+                                            value="16000">
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <label for="wasteDisposalPrice" class="form-label">危废处置单价 (元/吨)</label>
+                                        <input type="number" step="0.1" class="form-control" id="wasteDisposalPrice"
+                                            value="3000">
+                                    </div>
+                                </div>
+                                <div class="regeneration-group">
+                                    <div class="form-check form-switch mb-3">
+                                        <input class="form-check-input" type="checkbox" id="enableRegeneration">
+                                        <label class="form-check-label" for="enableRegeneration">颗粒状活性炭是否再生</label>
+                                    </div>
+                                    <div id="regenerationParams" style="display: none;">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label for="regenerationCost" class="form-label">再生处理费用 (元/吨)</label>
+                                                <input type="number" step="0.1" class="form-control"
+                                                    id="regenerationCost" value="8000">
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label for="regenerationTimes" class="form-label">再生次数</label>
+                                                <input type="number" class="form-control" id="regenerationTimes"
+                                                    value="3">
+                                                <div class="parameter-info">单次采购可循环使用次数</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-grid gap-2 mt-3">
+                            <button class="btn btn-primary" id="calculateBtn"><i class="bi bi-calculator me-1"></i>
+                                开始计算</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-card card mb-4" id="resultSection" style="display: none;">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="bi bi-graph-up me-2"></i>计算结果</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="result-group">
+                                    <div class="result-group-title">
+                                        <i class="bi bi-box-seam me-2"></i>活性炭箱体设计
+                                    </div>
+                                    <div class="result-item">
+                                        <span>所需过炭面积</span>
+                                        <span class="result-value" id="carbonArea"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>装填厚度</span>
+                                        <span class="result-value" id="fillingThicknessResult"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>抽屉尺寸</span>
+                                        <span class="result-value" id="drawerSizeResult"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>抽屉数量</span>
+                                        <span class="result-value" id="drawerCount"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>活性炭体积</span>
+                                        <span class="result-value" id="carbonVolume"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>活性炭重量</span>
+                                        <span class="result-value" id="carbonWeight"></span>
+                                    </div>
+                                </div>
+                                <div class="result-group mt-4">
+                                    <div class="result-group-title">
+                                        <i class="bi bi-aspect-ratio me-1"></i>推荐箱体尺寸
+                                    </div>
+                                    <span id="tankSizeOptions" class="result-value"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="result-group">
+                                    <div class="result-group-title">
+                                        <i class="bi bi-clock me-2"></i>运行参数
+                                    </div>
+                                    <div class="result-item">
+                                        <span>理论更换周期</span>
+                                        <span class="result-value" id="theoreticalCycle"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>经验更换周期</span>
+                                        <span class="result-value" id="experienceCycle"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>年更换次数</span>
+                                        <span class="result-value" id="yearlyReplacement"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>年活性炭用量</span>
+                                        <span class="result-value" id="yearlyCarbonUsage"></span>
+                                    </div>
+                                </div>
+
+                                <div class="result-group">
+                                    <div class="result-group-title">
+                                        <i class="bi bi-cash-coin me-1"></i><span
+                                            id="selectedCarbonCostTitle">成本运维费用（元）</span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>年采购成本</span>
+                                        <span class="result-value" id="yearlyCost"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>年危废处置成本</span>
+                                        <span class="result-value" id="wasteCost"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>年再生处理成本</span>
+                                        <span class="result-value" id="regenCost"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>3年总成本</span>
+                                        <span class="result-value" id="threeYearCost"></span>
+                                    </div>
+                                    <div class="result-item">
+                                        <span>5年总成本</span>
+                                        <span class="result-value" id="fiveYearCost"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="footer-note">
+                                <i class="bi bi-exclamation-triangle me-2"></i>计算结果仅供参考，实际应用请根据专业设计和具体工况调整
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-card card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="bi bi-journal-text me-2"></i>计算公式说明</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="accordion" id="formulaAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        <i class="bi bi-box-seam me-2"></i>活性炭箱体设计公式
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                    data-bs-parent="#formulaAccordion">
+                                    <div class="accordion-body">
+                                        <h6><i class="bi bi-1-circle me-2"></i>所需过炭面积计算</h6>
+                                        <p class="formula-card p-3">
+                                            S = Q ÷ v ÷ 3600<br>
+                                            其中：<br>
+                                            S - 过炭面积 (m²)<br>
+                                            Q - 风量 (m³/h)<br>
+                                            v - 空塔流速 (m/s) [蜂窝状取1.2，颗粒状取0.6]
+                                        </p>
+
+                                        <h6><i class="bi bi-2-circle me-2"></i>抽屉数量计算</h6>
+                                        <p class="formula-card p-3">
+                                            M = S ÷ (W × L) × 10⁶<br>
+                                            其中：<br>
+                                            M - 抽屉数量<br>
+                                            W - 抽屉宽度 (mm)<br>
+                                            L - 抽屉长度 (mm)
+                                        </p>
+
+                                        <h6><i class="bi bi-3-circle me-2"></i>活性炭体积计算</h6>
+                                        <p class="formula-card p-3">
+                                            V = M × L × W × D ÷ 10⁹<br>
+                                            其中：<br>
+                                            V - 活性炭体积 (m³)<br>
+                                            D - 装填厚度 (mm)
+                                        </p>
+
+                                        <h6><i class="bi bi-4-circle me-2"></i>活性炭重量计算</h6>
+                                        <p class="formula-card p-3">
+                                            W = V × ρ<br>
+                                            其中：<br>
+                                            W - 活性炭重量 (kg)<br>
+                                            ρ - 活性炭密度 (kg/m³) [蜂窝350，颗粒400]
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingTwo">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        <i class="bi bi-clock me-2"></i>更换周期计算公式
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                    data-bs-parent="#formulaAccordion">
+                                    <div class="accordion-body">
+                                        <h6><i class="bi bi-1-circle me-2"></i>理论更换周期公式</h6>
+                                        <p class="formula-card p-3">
+                                            T = (M × S × 10⁻⁶) ÷ (C × Q × t)<br>
+                                            其中：<br>
+                                            T - 更换周期 (天)<br>
+                                            M - 活性炭用量 (kg)<br>
+                                            S - 动态吸附量 (%) [一般取值15%]<br>
+                                            C - VOCs削减浓度 (mg/m³)<br>
+                                            Q - 风量 (m³/h)<br>
+                                            t - 每日运行时间 (小时/天)
+                                        </p>
+
+                                        <h6><i class="bi bi-2-circle me-2"></i>经验更换周期规则</h6>
+                                        <p class="formula-card p-3">
+                                            根据预处理情况调整：<br>
+                                            • 有预处理且捞渣≥2次/天 + 换水1次/周：<br>
+                                            &nbsp;&nbsp;- 蜂窝炭：60天<br>
+                                            &nbsp;&nbsp;- 颗粒炭：90天<br>
+                                            • 有预处理且捞渣≥2次/天 + 换水1次/半月：<br>
+                                            &nbsp;&nbsp;- 蜂窝炭：30天<br>
+                                            &nbsp;&nbsp;- 颗粒炭：60天
+                                        </p>
+
+                                        <h6><i class="bi bi-3-circle me-2"></i>注意事项</h6>
+                                        <p class="formula-card p-3">
+                                            •
+                                            活性炭每个更换周期内应当予以全部更换。活性炭箱体因空间、承重而造成实际体积小于规范参数设计要求的，应当等比例加大换炭频次，累计换炭量应不少于规范参数炭箱每个更换周期换炭量。<br>
+                                            • 企业应定期检测活性炭吸附装置废气出口VOCs浓度，当出口污染物浓度超过规定排放限值的70%时，应及时更换新活性炭。<br>
+                                            • 活性炭更换周期一般不应超过累计运行500小时或3个月。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingThree">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseThree" aria-expanded="false"
+                                        aria-controls="collapseThree">
+                                        <i class="bi bi-cash-coin me-2"></i>成本计算公式
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    aria-labelledby="headingThree" data-bs-parent="#formulaAccordion">
+                                    <div class="accordion-body">
+                                        <h6><i class="bi bi-1-circle me-2"></i>年采购成本</h6>
+                                        <p class="formula-card p-3">
+                                            年采购成本 = (年活性炭用量 × 采购单价) ÷ 1000
+                                        </p>
+
+                                        <h6><i class="bi bi-2-circle me-2"></i>年危废处置成本</h6>
+                                        <p class="formula-card p-3">
+                                            年危废处置成本 = (年活性炭用量 × 危废处置单价) ÷ 1000
+                                        </p>
+
+                                        <h6><i class="bi bi-3-circle me-2"></i>颗粒炭再生处理成本</h6>
+                                        <p class="formula-card p-3">
+                                            年再生成本 = (年活性炭用量 × 再生处理费用) ÷ (再生次数 × 1000)
+                                        </p>
+
+                                        <h6><i class="bi bi-4-circle me-2"></i>总成本计算</h6>
+                                        <p class="formula-card p-3">
+                                            N年总成本 = (年采购成本 + 年危废处置成本 + 年再生成本) × N
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingFour">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFour" aria-expanded="false"
+                                        aria-controls="collapseFour">
+                                        <i class="bi bi-book me-2"></i>参考资料
+                                    </button>
+                                </h2>
+                                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                    data-bs-parent="#formulaAccordion">
+                                    <div class="accordion-body">
+                                        <p><i
+                                                class="bi bi-file-earmark-text me-2"></i>本计算器基于江门市生态环境局2025年3月印发的《江门市2025年细颗粒物和臭氧污染协同防控工作方案》开发，主要参考内容：
+                                        </p>
+                                        <ul>
+                                            <li>《活性炭吸附工艺规范化建设及运行管理工作指引》</li>
+                                            <li>《吸附法工业有机废气治理工程技术规范》HJ 2026-2013 </li>
+                                            <li>《广东省涉挥发性有机物（VOCs）重点行业治理指引》</li>
+                                            <li>《广东省工业源挥发性有机物减排量核算方法（2023年修订版）》</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="footer-note">
+                        MIT Licensed | Copyright © 2025 Wing@HSEE
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // 预处理工艺切换
+            const hasPreTreatment = document.getElementById('hasPreTreatment');
+            const preTreatmentParams = document.getElementById('preTreatmentParams');
+
+            hasPreTreatment.addEventListener('change', function () {
+                preTreatmentParams.style.display = this.checked ? 'block' : 'none';
+            });
+
+            // 活性炭再生切换
+            const enableRegeneration = document.getElementById('enableRegeneration');
+            const regenerationParams = document.getElementById('regenerationParams');
+
+            enableRegeneration.addEventListener('change', function () {
+                regenerationParams.style.display = this.checked ? 'block' : 'none';
+            });
+
+            // 活性炭类型变化时调整默认参数
+            document.getElementById('carbonType').addEventListener('change', function () {
+                if (this.value === 'honeycomb') {
+                    document.getElementById('airVelocity').value = '1.2';
+                    document.getElementById('fillingThickness').value = '600';
+                    document.getElementById('carbonDensity').value = '350';
+                    document.getElementById('iodineValue').value = '650';
+                } else {
+                    document.getElementById('airVelocity').value = '0.6';
+                    document.getElementById('fillingThickness').value = '300';
+                    document.getElementById('carbonDensity').value = '400';
+                    document.getElementById('iodineValue').value = '800';
+                }
+            });
+
+            // 初始化状态
+            preTreatmentParams.style.display = hasPreTreatment.checked ? 'block' : 'none';
+            regenerationParams.style.display = enableRegeneration.checked ? 'block' : 'none';
+        });
+
+        document.getElementById('calculateBtn').addEventListener('click', function () {
+            calculate();
+        });
+
+        function calculate() {
+            // 获取输入参数
+            const airflow = parseFloat(document.getElementById('airflow').value);
+            const inletConcentration = parseFloat(document.getElementById('inletConcentration').value);
+            const carbonType = document.getElementById('carbonType').value;
+            const operationTime = parseFloat(document.getElementById('operationTime').value);
+            const hasPreTreatment = document.getElementById('hasPreTreatment').checked;
+            const waterChangeFrequency = hasPreTreatment ? document.getElementById('waterChangeFrequency').value : null;
+            const slagFrequency = hasPreTreatment ? document.getElementById('slagFrequency').value : null;
+
+            // 高级参数
+            const iodineValue = parseFloat(document.getElementById('iodineValue').value);
+            const dynamicAdsorption = parseFloat(document.getElementById('dynamicAdsorption').value);
+            const carbonDensity = parseFloat(document.getElementById('carbonDensity').value);
+            const airVelocity = parseFloat(document.getElementById('airVelocity').value);
+            const fillingThickness = parseFloat(document.getElementById('fillingThickness').value);
+            const drawerSize = document.getElementById('drawerSize').value.split('×');
+            const drawerLength = parseFloat(drawerSize[0]);
+            const drawerWidth = parseFloat(drawerSize[1]);
+
+            // 成本参数
+            const honeycombPrice = parseFloat(document.getElementById('honeycombPrice').value);
+            const granularPrice = parseFloat(document.getElementById('granularPrice').value);
+            const wasteDisposalPrice = parseFloat(document.getElementById('wasteDisposalPrice').value);
+            const enableRegeneration = document.getElementById('enableRegeneration').checked;
+            const regenerationCost = enableRegeneration ? parseFloat(document.getElementById('regenerationCost').value) : 0;
+            const regenerationTimes = enableRegeneration ? parseFloat(document.getElementById('regenerationTimes').value) : 1;
+
+            // 根据活性炭类型调整默认参数
+            let defaultAirVelocity, defaultFillingThickness, defaultDensity;
+            if (carbonType === 'honeycomb') {
+                defaultAirVelocity = 1.2;
+                defaultFillingThickness = 600;
+                defaultDensity = 350;
+            } else {
+                defaultAirVelocity = 0.6;
+                defaultFillingThickness = 300;
+                defaultDensity = 400;
+            }
+
+            // 如果用户没有修改高级参数，则使用默认值
+            const usedAirVelocity = isNaN(airVelocity) ? defaultAirVelocity : airVelocity;
+            const usedFillingThickness = isNaN(fillingThickness) ? defaultFillingThickness : fillingThickness;
+            const usedDensity = isNaN(carbonDensity) ? defaultDensity : carbonDensity;
+
+            // 计算活性炭箱体参数
+            // 1. 所需过炭面积
+            const carbonArea = airflow / usedAirVelocity / 3600;
+
+            // 2. 抽屉数量
+            const drawerCount = Math.ceil(carbonArea / (drawerWidth / 1000) / (drawerLength / 1000));
+
+            // 3. 活性炭体积
+            const carbonVolume = drawerCount * (drawerLength * drawerWidth * usedFillingThickness) / 1e9;
+
+            // 4. 活性炭重量
+            const carbonWeight = carbonVolume * usedDensity;
+
+            // 5. 推荐箱体尺寸
+            const tankSizeOptions = [];
+            if (carbonType === 'honeycomb') {
+                if (drawerCount <= 16) {
+                    tankSizeOptions.push("2600×1275×2800mm (较高型)");
+                    tankSizeOptions.push("2600×2515×1450mm (较宽型)");
+                } else {
+                    tankSizeOptions.push("1950×1895×2400mm (均衡型)");
+                }
+            } else {
+                tankSizeOptions.push("2600×2550×1540mm (两侧门)");
+            }
+
+            // 计算更换周期
+            // 1. 理论计算
+            const theoreticalCycleDays = (carbonWeight * (dynamicAdsorption / 100) * 1e6) /
+                (inletConcentration * airflow * operationTime);
+
+            // 2. 经验调整
+            let experienceCycleDays;
+            if (hasPreTreatment && slagFrequency === 'twice') {
+                if (waterChangeFrequency === 'weekly') {
+                    experienceCycleDays = carbonType === 'honeycomb' ? 60 : 90;
+                } else if (waterChangeFrequency === 'biweekly') {
+                    experienceCycleDays = carbonType === 'honeycomb' ? 30 : 60;
+                }
+            } else {
+                // 无预处理或其他情况
+                experienceCycleDays = carbonType === 'honeycomb' ? 30 : 60;
+            }
+
+            // 年更换次数（基于经验值，按300工作天计算，限制在4-12次之间）
+            let yearlyReplacement = Math.floor(300 / experienceCycleDays);
+            yearlyReplacement = Math.min(Math.max(yearlyReplacement, 4), 12);
+
+            // 显示结果
+            document.getElementById('carbonArea').textContent = carbonArea.toFixed(2) + " m²";
+            document.getElementById('fillingThicknessResult').textContent = usedFillingThickness + " mm";
+            document.getElementById('drawerSizeResult').textContent = document.getElementById('drawerSize').value + " mm";
+            document.getElementById('drawerCount').textContent = drawerCount + " 个";
+            document.getElementById('carbonVolume').textContent = carbonVolume.toFixed(2) + " m³";
+            document.getElementById('carbonWeight').textContent = carbonWeight.toFixed(0) + " kg";
+
+            // 显示箱体尺寸选项
+            const tankSizeOptionsDiv = document.getElementById('tankSizeOptions');
+            tankSizeOptionsDiv.innerHTML = '';
+            tankSizeOptions.forEach(option => {
+                const span = document.createElement('span');
+                span.className = 'tank-size-option';
+                span.textContent = option;
+                tankSizeOptionsDiv.appendChild(span);
+            });
+
+            document.getElementById('theoreticalCycle').textContent = theoreticalCycleDays.toFixed(1) + " 天";
+            document.getElementById('experienceCycle').textContent = experienceCycleDays + " 天";
+            document.getElementById('yearlyReplacement').textContent = yearlyReplacement + " 次/年";
+            document.getElementById('yearlyCarbonUsage').textContent = (yearlyReplacement * carbonWeight).toFixed(0) + " kg/年";
+
+            // 更新成本分析
+            updateCostAnalysis(carbonType, yearlyReplacement, carbonWeight, honeycombPrice, granularPrice, wasteDisposalPrice, enableRegeneration, regenerationCost, regenerationTimes);
+
+            // 显示结果区域
+            document.getElementById('resultSection').style.display = 'block';
+
+            // 滚动到结果区域
+            document.getElementById('resultSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function updateCostAnalysis(carbonType, yearlyReplacement, carbonWeight, honeycombPrice, granularPrice, wasteDisposalPrice, enableRegeneration, regenerationCost, regenerationTimes) {
+            // 成本计算（当前选择的活性炭类型）
+            const yearlyCarbonUsage = yearlyReplacement * carbonWeight;
+
+            let yearlyCost, wasteCost, regenCost;
+            if (carbonType === 'honeycomb') {
+                document.getElementById('selectedCarbonCostTitle').textContent = "蜂窝活性炭费用(元)";
+                yearlyCost = (yearlyCarbonUsage * honeycombPrice) / 1000;
+                wasteCost = (yearlyCarbonUsage * wasteDisposalPrice) / 1000;
+                regenCost = 0; // 蜂窝炭不适用再生
+            } else {
+                document.getElementById('selectedCarbonCostTitle').textContent = "颗粒活性炭费用(元)";
+                yearlyCost = (yearlyCarbonUsage * granularPrice) / (regenerationTimes * 1000);
+                wasteCost = (yearlyCarbonUsage * wasteDisposalPrice) / (regenerationTimes * 1000);
+                regenCost = enableRegeneration ? (yearlyCarbonUsage * regenerationCost) / (regenerationTimes * 1000) : 0;
+            }
+
+            // 多年总成本计算
+            const threeYearCost = (yearlyCost + wasteCost + regenCost) * 3;
+            const fiveYearCost = (yearlyCost + wasteCost + regenCost) * 5;
+
+            // 显示成本
+            document.getElementById('yearlyCost').textContent = yearlyCost.toFixed(0);
+            document.getElementById('wasteCost').textContent = wasteCost.toFixed(0);
+            document.getElementById('regenCost').textContent = regenCost.toFixed(0);
+            document.getElementById('threeYearCost').textContent = threeYearCost.toFixed(0);
+            document.getElementById('fiveYearCost').textContent = fiveYearCost.toFixed(0);
+        }
+    </script>
+</body>
+
+</html>

@@ -1,6 +1,4 @@
 (function() {
-  console.log('✅ frontmatter-render plugin loaded');
-
   // 简单 YAML 解析器（支持键值对和数组）
   function parseFrontMatter(fmString) {
     const lines = fmString.split('\n');
@@ -14,28 +12,25 @@
       if (!line) continue;
 
       if (line.startsWith('- ')) {
-        if (!isArray) {
-          currentArray = [];
-          isArray = true;
-        }
+        isArray = true;
         currentArray.push(line.substring(2).trim());
         continue;
-      } else {
-        if (isArray) {
-          data[currentKey] = currentArray;
-          currentArray = [];
-          isArray = false;
-        }
-        const sepIndex = line.indexOf(':');
-        if (sepIndex > -1) {
-          currentKey = line.substring(0, sepIndex).trim();
-          let value = line.substring(sepIndex + 1).trim();
-          // 尝试转换类型
-          if (value === 'true') value = true;
-          else if (value === 'false') value = false;
-          else if (!isNaN(value) && value !== '') value = Number(value);
-          data[currentKey] = value;
-        }
+      }
+
+      if (isArray) {
+        data[currentKey] = currentArray;
+        currentArray = [];
+        isArray = false;
+      }
+      const sepIndex = line.indexOf(':');
+      if (sepIndex > -1) {
+        currentKey = line.substring(0, sepIndex).trim();
+        let value = line.substring(sepIndex + 1).trim();
+        // 尝试转换类型
+        if (value === 'true') value = true;
+        else if (value === 'false') value = false;
+        else if (!isNaN(value) && value !== '') value = Number(value);
+        data[currentKey] = value;
       }
     }
     if (isArray) {
@@ -60,21 +55,18 @@
     hook.beforeEach(function(content) {
       // 清洗 BOM 和开头空白（兼容性）
       content = content.replace(/^\uFEFF/, '').replace(/^\s+/, '');
-      
+
       const match = content.match(/^---\n([\s\S]*?)\n---/);
       if (!match) {
         return content;
       }
 
-      const fmString = match[1];
-      const fm = parseFrontMatter(fmString);
-      const afterFrontmatter = content.substring(match.index + match[0].length);
-      let processed = afterFrontmatter;
+      const fm = parseFrontMatter(match[1]);
+      let processed = content.substring(match[0].length);
 
       // ---------- 处理 date ----------
       if (fm.date) {
-        const formatted = formatDate(fm.date);
-        processed = processed.replace(/\{\{\s*date\s*\}\}/g, formatted);
+        processed = processed.replace(/\{\{\s*date\s*\}\}/g, formatDate(fm.date));
       }
 
       // ---------- 遍历所有字段 ----------
@@ -88,12 +80,11 @@
 
           if (typeof value === 'number' && value > 0) {
             // 纯数字：从 1 到 value
-            start = 1;
             end = value;
             valid = true;
           } else if (typeof value === 'string' && value.includes('-')) {
             // 范围字符串：如 "100-200"
-            const parts = value.split('-').map(s => parseInt(s.trim()));
+            const parts = value.split('-').map(s => parseInt(s.trim(), 10));
             if (parts.length === 2 && !isNaN(parts[0]) && !isNaN(parts[1]) && parts[0] <= parts[1]) {
               start = parts[0];
               end = parts[1];
@@ -106,8 +97,7 @@
               const num = start + i;
               return `<span class="frontmatter-btn frontmatter-btn-rules">[${num}](#t${num})</span>`;
             }).join(' ');
-            const regex = new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g');
-            processed = processed.replace(regex, linkHtml);
+            processed = processed.replace(new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g'), linkHtml);
           }
           continue;
         }
@@ -116,14 +106,10 @@
         if (Array.isArray(value)) {
           if (value.length === 0) {
             // 空数组直接移除占位符
-            const regexDirect = new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g');
-            processed = processed.replace(regexDirect, '');
-            const regexBlock = new RegExp(`\\{\\{\\s*#${key}\\s*\\}\\}[\\s\\S]*?\\{\\{\\s*\\/${key}\\s*\\}\\}`, 'g');
-            processed = processed.replace(regexBlock, '');
+            processed = processed.replace(new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g'), '');
+            processed = processed.replace(new RegExp(`\\{\\{\\s*#${key}\\s*\\}\\}[\\s\\S]*?\\{\\{\\s*\\/${key}\\s*\\}\\}`, 'g'), '');
             continue;
           }
-
-          let linkHtml;
 
           // --- 特殊处理 category：支持动态后缀和默认路径 ---
           if (key === 'category') {
@@ -142,32 +128,25 @@
             ).join(' ');
             processed = processed.replace(/\{\{\s*category\s*\}\}/g, defaultHtml);
 
-            // 跳过后面的通用替换，因为已经处理完毕
+            // 已经处理完毕，跳过后面的通用替换
             continue;
           }
 
           // --- 处理 tags ---
-          if (key === 'tags') {
-            linkHtml = value.map(item =>
-              `<span class="frontmatter-btn">[${item}](/Others/tags#${encodeURIComponent(item)})</span>`
-            ).join(' ');
-          } else {
+          const linkHtml = key === 'tags'
+            ? value.map(item => `<span class="frontmatter-btn">[${item}](/Others/tags#${encodeURIComponent(item)})</span>`).join(' ')
             // 其他数组（无链接，纯文本）
-            linkHtml = value.map(item => `<span>${item}</span>`).join(' ');
-          }
+            : value.map(item => `<span>${item}</span>`).join(' ');
 
           // 替换 {{ key }} 和 {{#key}}...{{/key}}
-          const regexDirect = new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g');
-          processed = processed.replace(regexDirect, linkHtml);
-          const regexBlock = new RegExp(`\\{\\{\\s*#${key}\\s*\\}\\}[\\s\\S]*?\\{\\{\\s*\\/${key}\\s*\\}\\}`, 'g');
-          processed = processed.replace(regexBlock, linkHtml);
+          processed = processed.replace(new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g'), linkHtml);
+          processed = processed.replace(new RegExp(`\\{\\{\\s*#${key}\\s*\\}\\}[\\s\\S]*?\\{\\{\\s*\\/${key}\\s*\\}\\}`, 'g'), linkHtml);
           continue;
         }
 
         // ----- 普通字段（字符串、数字、布尔） -----
         if (typeof value !== 'object') {
-          const regex = new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g');
-          processed = processed.replace(regex, value);
+          processed = processed.replace(new RegExp(`\\{\\{\\s*${key}\\s*\\}\\}`, 'g'), value);
         }
       }
 
@@ -176,13 +155,15 @@
   }
 
   // 注册插件
-  if (window.$docsify) {
+  function register() {
     window.$docsify.plugins = (window.$docsify.plugins || []).concat(frontmatterRenderPlugin);
+  }
+
+  if (window.$docsify) {
+    register();
   } else {
     document.addEventListener('DOMContentLoaded', function() {
-      if (window.$docsify) {
-        window.$docsify.plugins = (window.$docsify.plugins || []).concat(frontmatterRenderPlugin);
-      }
+      if (window.$docsify) register();
     });
   }
 })();

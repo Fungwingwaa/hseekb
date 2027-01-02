@@ -4,10 +4,7 @@
   // =====================================================================
   const settings = {
     persist: true,
-    sync: true,
-    theme: 'classic',
-    tabComments: true,
-    tabHeadings: true
+    theme: 'classic'
   };
 
   if (window.$docsify && window.$docsify.tabs) {
@@ -49,43 +46,24 @@
     const headingRegex = /^####\s*\*{2}\s*(.*?)\s*\*{2}\s*$/;
     const commentRegex = /^<!--\s+tab:\s*(.*?)\s+-->$/;
 
-    let i = 0;
-    while (i < lines.length) {
-      const line = lines[i];
-      let match;
-
-      if ((match = line.match(headingRegex)) !== null) {
-        const title = match[1].trim();
-        if (title) {
-          if (currentTab) {
-            currentTab.content = currentContent.join('\n');
-            tabs.push(currentTab);
-          }
-          currentTab = { title, content: '' };
-          currentContent = [];
-          i++;
-          continue;
-        }
-      }
-
-      if ((match = line.match(commentRegex)) !== null) {
-        const title = match[1].trim();
-        if (title) {
-          if (currentTab) {
-            currentTab.content = currentContent.join('\n');
-            tabs.push(currentTab);
-          }
-          currentTab = { title, content: '' };
-          currentContent = [];
-          i++;
-          continue;
-        }
-      }
-
+    function startTab(title) {
       if (currentTab) {
+        currentTab.content = currentContent.join('\n');
+        tabs.push(currentTab);
+      }
+      currentTab = { title };
+      currentContent = [];
+    }
+
+    for (const line of lines) {
+      const match = line.match(headingRegex) || line.match(commentRegex);
+      const title = match ? match[1].trim() : '';
+
+      if (title) {
+        startTab(title);
+      } else if (currentTab) {
         currentContent.push(line);
       }
-      i++;
     }
     if (currentTab) {
       currentTab.content = currentContent.join('\n');

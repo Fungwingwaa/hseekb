@@ -1,3 +1,4 @@
+// scroll-top.js
 (function() {
   var scrollBound = false;
 
@@ -5,19 +6,14 @@
   function toggleBtn() {
     var btn = document.getElementById('scroll-top-btn');
     if (!btn) return;
-    if (window.scrollY > 500) {
-      btn.style.display = 'flex';
-    } else {
-      btn.style.display = 'none';
-    }
+    btn.style.display = window.scrollY > 500 ? 'flex' : 'none';
   }
 
   // 绑定滚动事件（只执行一次）
   function bindScroll() {
-    if (!scrollBound) {
-      window.addEventListener('scroll', toggleBtn);
-      scrollBound = true;
-    }
+    if (scrollBound) return;
+    window.addEventListener('scroll', toggleBtn);
+    scrollBound = true;
   }
 
   // 初始化按钮（每次页面切换都会调用）
@@ -42,7 +38,7 @@
     hook.afterEach(function(html) {
       return html + `
         <div id="scroll-top-btn" class="scroll-top-btn" aria-label="返回顶部">
-          <i class="bi bi-chevron-double-up" style="margin-top: -1px;color: white"></i>
+          <i class="bi bi-chevron-double-up" style="margin-top: -1px"></i>
         </div>
       `;
     });

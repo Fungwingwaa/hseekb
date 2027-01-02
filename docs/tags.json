@@ -208,7 +208,8 @@
           "date": "2009-10-01",
           "author": "国务院",
           "category": [
-            "生态环境行政法规"
+            "生态环境行政法规",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
             "规划和分区管控"
@@ -323,23 +324,6 @@
         }
       },
       {
-        "link": "Laws/P2/EE/jsxmhjbhgltl",
-        "frontmatter": {
-          "title": "建设项目环境保护管理条例",
-          "date": "2017-07-16",
-          "author": "国务院",
-          "order": "1",
-          "category": [
-            "生态环境行政法规",
-            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
-          ],
-          "tags": [
-            "环评"
-          ],
-          "rules": "30"
-        }
-      },
-      {
         "link": "Laws/P4/1MEE/hjyxpjgzcybf",
         "frontmatter": {
           "title": "环境影响评价公众参与办法",
@@ -415,21 +399,6 @@
         }
       },
       {
-        "link": "Laws/P4/1MEE/jsxmhjyxpjwjfjspgd",
-        "frontmatter": {
-          "title": "建设项目环境影响评价文件分级审批规定",
-          "date": "2009-03-01",
-          "author": "原环境保护部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "环评"
-          ],
-          "rules": "11"
-        }
-      },
-      {
         "link": "Laws/P4/1MEE/jsxmhjyxpjxwzzylzgd",
         "frontmatter": {
           "title": "建设项目环境影响评价行为准则与廉政规定",
@@ -442,6 +411,21 @@
             "环评"
           ],
           "rules": "21"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/jsxmsthjyxpjwjfjspgd",
+        "frontmatter": {
+          "title": "建设项目生态环境影响评价文件分级审批规定",
+          "date": "2009-03-01",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部规章"
+          ],
+          "tags": [
+            "环评"
+          ],
+          "rules": "10"
         }
       },
       {
@@ -477,11 +461,11 @@
         }
       },
       {
-        "link": "Laws/P5/jsxmhjyxpjflglml",
+        "link": "Laws/P5/jsxmsthjyxpjflglml2027",
         "frontmatter": {
-          "title": "建设项目环境影响评价分类管理名录（2021年版）",
+          "title": "建设项目生态环境影响评价分类管理名录（2027年版）",
           "shortTitle": "建设项目环评分类名录",
-          "date": "2021-01-01",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "order": "1",
           "category": [
@@ -1034,24 +1018,10 @@
             "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
-            "监测"
+            "监测",
+            "自行监测"
           ],
           "rules": "49"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/hjjcglbf",
-        "frontmatter": {
-          "title": "环境监测管理办法",
-          "date": "2007-09-01",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "监测"
-          ],
-          "rules": "23"
         }
       },
       {
@@ -1066,7 +1036,22 @@
           "tags": [
             "监测"
           ],
-          "rules": "20"
+          "rules": "18"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/sthjjcjsfwjgglbf",
+        "frontmatter": {
+          "title": "生态环境监测技术服务机构管理办法",
+          "date": "2027-02-01",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部规章"
+          ],
+          "tags": [
+            "监测"
+          ],
+          "rules": "22"
         }
       },
       {
@@ -1082,21 +1067,6 @@
             "监测"
           ],
           "rules": "19"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/wryzdjkssxcjdjcbf",
-        "frontmatter": {
-          "title": "污染源自动监控设施现场监督检查办法",
-          "date": "2012-04-01",
-          "author": "原环境保护部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "监测"
-          ],
-          "rules": "29"
         }
       },
       {
@@ -1219,6 +1189,22 @@
           "number": "HJ 212—2025",
           "shortTitle": "自动监测数据传输要求",
           "date": "2026-01-01",
+          "author": "生态环境部",
+          "category": [
+            "监测技术规范"
+          ],
+          "tags": [
+            "监测"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P3HJ/4MT/HJ-355-2019",
+        "frontmatter": {
+          "title": "水污染源在线监测系统（CODCr、NH3-N 等）运行技术规范（HJ 355—2019）",
+          "number": "HJ 355—2019",
+          "shortTitle": "水污染源在线监测系统技术规范",
+          "date": "2020-03-24",
           "author": "生态环境部",
           "category": [
             "监测技术规范"
@@ -1645,7 +1631,7 @@
           "tags": [
             "信息公开"
           ],
-          "rules": "33"
+          "rules": "32"
         }
       }
     ],
@@ -1734,7 +1720,7 @@
         }
       },
       {
-        "link": "Laws/P5/gdwrypwxkflglml",
+        "link": "Laws/P5/gdwrypwxkflglml2019",
         "frontmatter": {
           "title": "固定污染源排污许可分类管理名录（2019年版）",
           "shortTitle": "排污许可分类名录",
@@ -2135,6 +2121,22 @@
         }
       },
       {
+        "link": "Standards/P3HJ/2PP/HJ-1123-2020",
+        "frontmatter": {
+          "title": "排污许可证申请与核发技术规范  制鞋工业（HJ 1123—2020）",
+          "number": "HJ 1123—2020",
+          "shortTitle": "排污证核发  制鞋工业",
+          "date": "2020-03-27",
+          "author": "生态环境部",
+          "category": [
+            "排污许可规范"
+          ],
+          "tags": [
+            "排污许可"
+          ]
+        }
+      },
+      {
         "link": "Standards/P3HJ/2PP/HJ-1200-2021",
         "frontmatter": {
           "title": "排污许可证申请与核发技术规范  工业固体废物（试行）（HJ 1200—2021）",
@@ -2219,12 +2221,12 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-847-2017",
+        "link": "Standards/P3HJ/2PP/HJ-846-2026",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  水泥工业（HJ 847—2017）",
-          "number": "HJ 847—2017",
-          "shortTitle": "排污证核发  水泥工业",
-          "date": "2017-07-27",
+          "title": "排污许可证申请与核发技术规范  钢铁工业（HJ 846—2026）",
+          "number": "HJ 846—2026",
+          "shortTitle": "排污证核发  钢铁工业",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -2235,12 +2237,28 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-853-2017",
+        "link": "Standards/P3HJ/2PP/HJ-847-2017",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  石化工业（HJ 853—2017）",
-          "number": "HJ 853—2017",
+          "title": "排污许可证申请与核发技术规范  水泥工业（HJ 847—2017）",
+          "number": "HJ 847—2017",
+          "shortTitle": "排污证核发  水泥工业",
+          "date": "2017-07-27",
+          "author": "原环境保护部",
+          "category": [
+            "排污许可规范"
+          ],
+          "tags": [
+            "排污许可"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P3HJ/2PP/HJ-853-2026",
+        "frontmatter": {
+          "title": "排污许可证申请与核发技术规范  石化工业（HJ 853—2026）",
+          "number": "HJ 853—2026",
           "shortTitle": "排污证核发  石化工业",
-          "date": "2017-08-22",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -2257,7 +2275,7 @@
           "number": "HJ 855—2017",
           "shortTitle": "排污证核发  电镀工业",
           "date": "2017-09-18",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -2273,7 +2291,7 @@
           "number": "HJ 856—2017",
           "shortTitle": "排污证核发  平板玻璃",
           "date": "2017-09-12",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -2289,7 +2307,7 @@
           "number": "HJ 859.1—2017",
           "shortTitle": "排污证核发  制革工业",
           "date": "2017-09-29",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -2321,7 +2339,7 @@
           "number": "HJ 861—2017",
           "shortTitle": "排污证核发  纺织印染",
           "date": "2017-09-29",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -2381,12 +2399,12 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-953-2018",
+        "link": "Standards/P3HJ/2PP/HJ-953.2-2026",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  锅炉（HJ 953—2018）",
-          "number": "HJ 953—2018",
+          "title": "排污许可证申请与核发技术规范  锅炉（HJ 953.2—2026）",
+          "number": "HJ 953.2—2026",
           "shortTitle": "排污证核发  锅炉",
-          "date": "2018-07-31",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -2429,12 +2447,12 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-971-2018",
+        "link": "Standards/P3HJ/2PP/HJ-971-2026",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  汽车制造业（HJ 971—2018）",
-          "number": "HJ 971—2018",
+          "title": "排污许可证申请与核发技术规范  汽车制造业（HJ 971—2026）",
+          "number": "HJ 971—2026",
           "shortTitle": "排污证核发  汽车制造",
-          "date": "2018-09-28",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -2477,6 +2495,40 @@
             "自行监测"
           ],
           "rules": "148-186"
+        }
+      },
+      {
+        "link": "Laws/P2/EE/sthjjctl",
+        "frontmatter": {
+          "title": "生态环境监测条例",
+          "date": "2026-08-15",
+          "author": "国务院",
+          "order": "3",
+          "category": [
+            "生态环境行政法规",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
+          ],
+          "tags": [
+            "监测",
+            "自行监测"
+          ],
+          "rules": "49"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/pwdwzxjcglbf",
+        "frontmatter": {
+          "title": "排污单位自行监测管理办法",
+          "date": "2027-02-01",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部规章",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
+          ],
+          "tags": [
+            "自行监测"
+          ],
+          "rules": "35"
         }
       },
       {
@@ -2849,6 +2901,22 @@
         }
       },
       {
+        "link": "Standards/P3HJ/5SMT/HJ-878-2017",
+        "frontmatter": {
+          "title": "排排污单位自行监测技术指南  钢铁工业及炼焦化学工业（HJ 878—2017）",
+          "number": "HJ 878—2017",
+          "shortTitle": "自行监测指南  钢铁及炼焦化学",
+          "date": "2018-01-01",
+          "author": "原环境保护部",
+          "category": [
+            "自行监测指南"
+          ],
+          "tags": [
+            "自行监测"
+          ]
+        }
+      },
+      {
         "link": "Standards/P3HJ/5SMT/HJ-879-2017",
         "frontmatter": {
           "title": "排污单位自行监测技术指南  纺织印染工业（HJ 879—2017）",
@@ -3053,8 +3121,7 @@
           "date": "2017-03-27",
           "author": "原环境保护部办公厅",
           "category": [
-            "名录",
-            "<i class=\"bi bi-table\"></i>"
+            "名录"
           ],
           "tags": [
             "大气"
@@ -3304,6 +3371,22 @@
           ],
           "tags": [
             "水",
+            "大气"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P1GB/1G/GB-31574-2015",
+        "frontmatter": {
+          "title": "再生铜、铝、铅、锌工业污染物排放标准（GB 31574—2015）",
+          "number": "GB 31574—2015",
+          "shortTitle": "再生铜、铝、铅、锌工业污染物排放标准",
+          "date": "2015-07-01",
+          "author": "原环境保护部",
+          "category": [
+            "大气环境国标"
+          ],
+          "tags": [
             "大气"
           ]
         }
@@ -4067,6 +4150,23 @@
         }
       },
       {
+        "link": "Standards/P1GB/4N/GB-48334-2026",
+        "frontmatter": {
+          "title": "城市轨道交通噪声排放标准（第一阶段）（GB 48334—2026）",
+          "number": "GB 48334—2026",
+          "shortTitle": "城市轨道交通噪声排放标准",
+          "date": "2027-01-01",
+          "author": "生态环境部",
+          "category": [
+            "环境噪声国标"
+          ],
+          "tags": [
+            "噪声",
+            "移动源"
+          ]
+        }
+      },
+      {
         "link": "Standards/P3HJ/4MT/HJ-1014-2020",
         "frontmatter": {
           "title": "非道路柴油移动机械污染物排放控制技术要求（HJ 1014—2020）",
@@ -4221,7 +4321,8 @@
           "date": "2025-01-01",
           "author": "生态环境部",
           "category": [
-            "生态环境部规章"
+            "生态环境部规章",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
             "水"
@@ -4295,7 +4396,7 @@
         }
       },
       {
-        "link": "Laws/P5/gdsxjyscsyyssybhqml",
+        "link": "Laws/P5/gdsxjyscsyyssybhqml2023",
         "frontmatter": {
           "title": "广东省县级以上城市饮用水水源保护区名录（2023年）",
           "shortTitle": "广东饮用水水源保护区名录",
@@ -4362,6 +4463,22 @@
         }
       },
       {
+        "link": "Standards/P1GB/2W/GB-13457-2025",
+        "frontmatter": {
+          "title": "屠宰及肉类加工工业水污染物排放标准（GB 13457—2025）",
+          "number": "GB 13457—2025",
+          "shortTitle": "屠宰及肉类工业水污染物排放标准",
+          "date": "2026-01-01",
+          "author": "生态环境部",
+          "category": [
+            "水环境国标"
+          ],
+          "tags": [
+            "水"
+          ]
+        }
+      },
+      {
         "link": "Standards/P1GB/2W/GB-18466-2005",
         "frontmatter": {
           "title": "医疗机构水污染物排放标准（GB 18466—2005）",
@@ -4396,13 +4513,13 @@
         }
       },
       {
-        "link": "Standards/P1GB/2W/GB-19821-2005",
+        "link": "Standards/P1GB/2W/GB-19821-2025",
         "frontmatter": {
-          "title": "啤酒工业污染物排放标准（GB 19821—2005）",
-          "number": "GB 19821—2005",
-          "shortTitle": "啤酒工业污染物排放标准",
-          "date": "2006-01-01",
-          "author": "原国家环境保护总局",
+          "title": "酒类制造业水污染物排放标准（GB 19821—2025）",
+          "number": "GB 19821—2025",
+          "shortTitle": "酒类制造业水污染物排放标准",
+          "date": "2026-01-01",
+          "author": "生态环境部",
           "category": [
             "水环境国标"
           ],
@@ -4512,11 +4629,11 @@
         }
       },
       {
-        "link": "Standards/P1GB/2W/GB-27631-2011",
+        "link": "Standards/P1GB/2W/GB-27632-2011",
         "frontmatter": {
-          "title": "发酵酒精和白酒工业水污染物排放标准（GB 27631—2011）",
-          "number": "GB 27631—2011",
-          "shortTitle": "发酵酒精和白酒工业污水排放标准",
+          "title": "橡胶制品工业污染物排放标准（GB 27632—2011）",
+          "number": "GB 27632—2011",
+          "shortTitle": "橡胶制品工业污染物排放标准",
           "date": "2012-01-01",
           "author": "原环境保护部",
           "category": [
@@ -4596,6 +4713,22 @@
         }
       },
       {
+        "link": "Standards/P1GB/2W/GB-3838.1-2026",
+        "frontmatter": {
+          "title": "饮用水水源地水环境质量标准（GB 3838.1—2026）",
+          "number": "GB 3838.1—2026",
+          "shortTitle": "饮用水水源地水环境质量标准",
+          "date": "2028-01-01",
+          "author": "生态环境部",
+          "category": [
+            "水环境国标"
+          ],
+          "tags": [
+            "水"
+          ]
+        }
+      },
+      {
         "link": "Standards/P1GB/2W/GB-39731-2020",
         "frontmatter": {
           "title": "电子工业水污染物排放标准（GB 39731—2020）",
@@ -4618,6 +4751,22 @@
           "number": "GB 4287—2026",
           "shortTitle": "纺织工业水污染物排放标准",
           "date": "2026-09-01",
+          "author": "生态环境部",
+          "category": [
+            "水环境国标"
+          ],
+          "tags": [
+            "水"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P1GB/2W/GB-46817-2025",
+        "frontmatter": {
+          "title": "食品加工制造业水污染物排放标准（GB 46817—2025）",
+          "number": "GB 46817—2025",
+          "shortTitle": "食品加工制造业水污染物排放标准",
+          "date": "2026-01-01",
           "author": "生态环境部",
           "category": [
             "水环境国标"
@@ -4824,21 +4973,6 @@
           ],
           "rules": "58"
         }
-      },
-      {
-        "link": "Laws/P4/1MEE/jahyhjgnqglbf",
-        "frontmatter": {
-          "title": "近岸海域环境功能区管理办法",
-          "date": "2010-12-22",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "海洋"
-          ],
-          "rules": "20"
-        }
       }
     ],
     "土壤": [
@@ -4871,21 +5005,6 @@
             "土壤"
           ],
           "rules": "21"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/nydtrhjglbf",
-        "frontmatter": {
-          "title": "农用地土壤环境管理办法（试行）",
-          "date": "2017-11-01",
-          "author": "原环境保护部等",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "土壤"
-          ],
-          "rules": "30"
         }
       },
       {
@@ -5272,33 +5391,18 @@
         }
       },
       {
-        "link": "Laws/P4/1MEE/dzfwwrhjfzglbf",
-        "frontmatter": {
-          "title": "电子废物污染环境防治管理办法",
-          "date": "2008-02-01",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "危险废物"
-          ],
-          "rules": "26"
-        }
-      },
-      {
         "link": "Laws/P4/1MEE/fqdqdzcpclzgxkglbf",
         "frontmatter": {
           "title": "废弃电器电子产品处理资格许可管理办法",
           "date": "2011-01-01",
-          "author": "原环境保护部",
+          "author": "生态环境部",
           "category": [
             "生态环境部规章"
           ],
           "tags": [
             "危险废物"
           ],
-          "rules": "27"
+          "rules": "21"
         }
       },
       {
@@ -5347,7 +5451,7 @@
         }
       },
       {
-        "link": "Laws/P5/gjwxfwml",
+        "link": "Laws/P5/gjwxfwml2025",
         "frontmatter": {
           "title": "国家危险废物名录（2025年版）",
           "shortTitle": "危险废物名录",
@@ -5364,7 +5468,7 @@
         }
       },
       {
-        "link": "Laws/P5/wxfwpcglqd",
+        "link": "Laws/P5/wxfwpcglqd2026",
         "frontmatter": {
           "title": "危险废物排除管理清单（2026年版）",
           "shortTitle": "危险废物排除管理清单",
@@ -5527,7 +5631,7 @@
         }
       },
       {
-        "link": "Laws/P5/dzssgsbzdml",
+        "link": "Laws/P5/dzssgsbzdml2024",
         "frontmatter": {
           "title": "低噪声施工设备指导名录（2024年版）",
           "shortTitle": "低噪声施工设备指导名录",
@@ -5575,13 +5679,13 @@
         }
       },
       {
-        "link": "Standards/P1GB/4N/GB-12523-2011",
+        "link": "Standards/P1GB/4N/GB-12523-2025",
         "frontmatter": {
-          "title": "建筑施工场界环境噪声排放标准（GB 12523—2011）",
-          "number": "GB 12523—2011",
+          "title": "建筑施工噪声排放标准（GB 12523—2025）",
+          "number": "GB 12523—2025",
           "shortTitle": "建筑施工噪声排放标准",
-          "date": "2012-07-01",
-          "author": "原环境保护部",
+          "date": "2026-01-01",
+          "author": "生态环境部",
           "category": [
             "环境噪声国标"
           ],
@@ -5619,6 +5723,23 @@
           ],
           "tags": [
             "噪声"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P1GB/4N/GB-48334-2026",
+        "frontmatter": {
+          "title": "城市轨道交通噪声排放标准（第一阶段）（GB 48334—2026）",
+          "number": "GB 48334—2026",
+          "shortTitle": "城市轨道交通噪声排放标准",
+          "date": "2027-01-01",
+          "author": "生态环境部",
+          "category": [
+            "环境噪声国标"
+          ],
+          "tags": [
+            "噪声",
+            "移动源"
           ]
         }
       }
@@ -5749,6 +5870,21 @@
         }
       },
       {
+        "link": "Laws/P4/2MEEOthers/sxzzflbf",
+        "frontmatter": {
+          "title": "射线装置分类办法",
+          "date": "2026-10-15",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部其他规定"
+          ],
+          "tags": [
+            "放射性"
+          ],
+          "rules": "39"
+        }
+      },
+      {
         "link": "Standards/P1GB/Others/GB-11806-2019",
         "frontmatter": {
           "title": "放射性物品安全运输规程（GB 11806—2019）",
@@ -5805,7 +5941,7 @@
         "link": "Laws/P4/1MEE/xhxwzhjgldjbf",
         "frontmatter": {
           "title": "新化学物质环境管理登记办法",
-          "date": "2021-01-01",
+          "date": "2026-10-24",
           "author": "生态环境部",
           "category": [
             "生态环境部规章"
@@ -5813,7 +5949,23 @@
           "tags": [
             "化学物质"
           ],
-          "rules": "55"
+          "rules": "48"
+        }
+      },
+      {
+        "link": "Laws/P5/yxkzhxpml",
+        "frontmatter": {
+          "title": "优先控制化学品名录",
+          "shortTitle": "优先控制化学品名录",
+          "date": "2025-12-25",
+          "author": "生态环境部等",
+          "order": "9",
+          "category": [
+            "名录"
+          ],
+          "tags": [
+            "化学物质"
+          ]
         }
       },
       {
@@ -5822,9 +5974,11 @@
           "title": "重点管控新污染物清单（2023年版）",
           "shortTitle": "重点管控新污染物清单",
           "date": "2023-03-01",
-          "author": "生态环境部",
+          "author": "生态环境部等",
+          "order": "8",
           "category": [
-            "名录"
+            "名录",
+            "<i class=\"bi bi-table\"></i>"
           ],
           "tags": [
             "化学物质"
@@ -5954,6 +6108,22 @@
         }
       },
       {
+        "link": "Laws/P1/EE/zhrmghggdbhhzltsf",
+        "frontmatter": {
+          "title": "中华人民共和国耕地保护和质量提升法",
+          "shortTitle": "耕地保护和质量提升法",
+          "date": "2027-01-01",
+          "author": "全国人民代表大会常务委员会",
+          "category": [
+            "生态环境法律"
+          ],
+          "tags": [
+            "生态保护"
+          ],
+          "rules": "72"
+        }
+      },
+      {
         "link": "Laws/P1/EE/zhrmghggjgyf",
         "frontmatter": {
           "title": "中华人民共和国国家公园法",
@@ -6038,7 +6208,7 @@
         "frontmatter": {
           "title": "中华人民共和国水法",
           "shortTitle": "水法",
-          "date": "2016-09-01",
+          "date": "2027-03-22",
           "author": "全国人民代表大会常务委员会",
           "category": [
             "生态环境法律"
@@ -6046,7 +6216,7 @@
           "tags": [
             "生态保护"
           ],
-          "rules": "82"
+          "rules": "102"
         }
       },
       {
@@ -6176,21 +6346,6 @@
             "生态保护"
           ],
           "rules": "48"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/gjjzrbhqjdjcbf",
-        "frontmatter": {
-          "title": "国家级自然保护区监督检查办法",
-          "date": "2006-12-01",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "生态保护"
-          ],
-          "rules": "22"
         }
       },
       {
@@ -6380,7 +6535,7 @@
           "tags": [
             "绿色低碳"
           ],
-          "rules": "51"
+          "rules": "50"
         }
       },
       {
@@ -6443,7 +6598,8 @@
           "date": "第1052~1242条",
           "order": "6",
           "category": [
-            "生态环境法典"
+            "生态环境法典",
+            "<i class=\"bi bi-shield-shaded\"></i>"
           ],
           "tags": [
             "执法"
@@ -6498,7 +6654,7 @@
           "tags": [
             "执法"
           ],
-          "rules": "22"
+          "rules": "20"
         }
       },
       {
@@ -6516,37 +6672,6 @@
             "行政强制"
           ],
           "rules": "25"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/hjbhzgbmssxzsctczzbf",
-        "frontmatter": {
-          "title": "环境保护主管部门实施限制生产、停产整治办法",
-          "shortTitle": "环保部门实施限制生产、停产整治办法",
-          "date": "2015-01-01",
-          "author": "原环境保护部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "执法"
-          ],
-          "rules": "22"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/hjjgzddwmlglbf",
-        "frontmatter": {
-          "title": "环境监管重点单位名录管理办法",
-          "date": "2023-01-01",
-          "author": "生态环境部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "执法"
-          ],
-          "rules": "17"
         }
       },
       {
@@ -6875,29 +7000,11 @@
         }
       },
       {
-        "link": "Laws/P7/GD/gdbycfml",
+        "link": "Laws/P7/GD/gdclb2026",
         "frontmatter": {
-          "title": "广东省生态环境不予行政处罚的轻微违法行为目录",
-          "shortTitle": "广东轻微违法不予处罚目录",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "3",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/GD/gdclb",
-        "frontmatter": {
-          "title": "广东省生态环境违法行为行政处罚罚款金额裁量表",
+          "title": "广东省生态环境行政处罚罚款金额裁量表（2026年版）",
           "shortTitle": "广东行政处罚裁量表",
-          "date": "2022-01-01",
+          "date": "2026-11-06",
           "author": "广东省生态环境厅",
           "order": "2",
           "category": [
@@ -6911,104 +7018,16 @@
         }
       },
       {
-        "link": "Laws/P7/GD/gdssthjxzcfzyclqgd",
-        "frontmatter": {
-          "title": "广东省生态环境行政处罚自由裁量权规定",
-          "shortTitle": "广东自由裁量权规定",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ],
-          "rules": "25"
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmbycfzy",
-        "frontmatter": {
-          "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为工作流程指引",
-          "shortTitle": "江门轻微违法不予处罚指引",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "category": [
-            "自由裁量"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmclb",
-        "frontmatter": {
-          "title": "江门市生态环境违法行为行政处罚自由裁量权裁量标准参照表",
-          "shortTitle": "江门行政处罚裁量表",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "2",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmsssgdssthjxzcfzyclqgdxz",
-        "frontmatter": {
-          "title": "江门市实施《广东省生态环境行政处罚自由裁量权规定》细则",
-          "shortTitle": "江门实施省裁量权规定细则",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ],
-          "rules": "16"
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmssthjyfbyxzcfdqwhjwfxwqd",
+        "link": "Laws/P7/JM/jmbfqd",
         "frontmatter": {
           "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为清单",
           "shortTitle": "江门轻微违法不予处罚清单",
-          "date": "2025-05-15",
+          "date": "2027-02-01",
           "author": "江门市生态环境局",
           "order": "3",
           "category": [
             "自由裁量",
             "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmwfqydqcnzy",
-        "frontmatter": {
-          "title": "江门市生态环境违法企业主动公开道歉承诺工作指引",
-          "shortTitle": "江门违法企业道歉承诺指引",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "category": [
-            "自由裁量"
           ],
           "tags": [
             "江门",
@@ -7063,21 +7082,6 @@
             "生物安全"
           ],
           "rules": "23"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/jckhbywswjjhjaqglbf",
-        "frontmatter": {
-          "title": "进出口环保用微生物菌剂环境安全管理办法",
-          "date": "2010-05-01",
-          "author": "原环境保护部等",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "生物安全"
-          ],
-          "rules": "36"
         }
       }
     ],
@@ -7354,7 +7358,7 @@
         }
       },
       {
-        "link": "Laws/P5/ylfwflml",
+        "link": "Laws/P5/ylfwflml2021",
         "frontmatter": {
           "title": "医疗废物分类目录（2021年版）",
           "shortTitle": "医疗废物分类目录",
@@ -7780,7 +7784,7 @@
         }
       },
       {
-        "link": "Laws/P5/gdsxjyscsyyssybhqml",
+        "link": "Laws/P5/gdsxjyscsyyssybhqml2023",
         "frontmatter": {
           "title": "广东省县级以上城市饮用水水源保护区名录（2023年）",
           "shortTitle": "广东饮用水水源保护区名录",
@@ -7796,29 +7800,11 @@
         }
       },
       {
-        "link": "Laws/P7/GD/gdbycfml",
+        "link": "Laws/P7/GD/gdclb2026",
         "frontmatter": {
-          "title": "广东省生态环境不予行政处罚的轻微违法行为目录",
-          "shortTitle": "广东轻微违法不予处罚目录",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "3",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/GD/gdclb",
-        "frontmatter": {
-          "title": "广东省生态环境违法行为行政处罚罚款金额裁量表",
+          "title": "广东省生态环境行政处罚罚款金额裁量表（2026年版）",
           "shortTitle": "广东行政处罚裁量表",
-          "date": "2022-01-01",
+          "date": "2026-11-06",
           "author": "广东省生态环境厅",
           "order": "2",
           "category": [
@@ -7829,25 +7815,6 @@
             "粤",
             "执法"
           ]
-        }
-      },
-      {
-        "link": "Laws/P7/GD/gdssthjxzcfzyclqgd",
-        "frontmatter": {
-          "title": "广东省生态环境行政处罚自由裁量权规定",
-          "shortTitle": "广东自由裁量权规定",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ],
-          "rules": "25"
         }
       }
     ],
@@ -7945,7 +7912,7 @@
         }
       },
       {
-        "link": "Laws/P5/hjbhzhml",
+        "link": "Laws/P5/hjbhzhml2021",
         "frontmatter": {
           "title": "环境保护综合名录（2021年版）",
           "shortTitle": "环保综合名录",
@@ -7962,9 +7929,9 @@
       {
         "link": "Laws/P8/xxyxflml",
         "frontmatter": {
-          "title": "现行有效法律目录（311件）",
+          "title": "现行有效法律目录（303件）",
           "shortTitle": "现行有效法律目录",
-          "date": "2026-07-08",
+          "date": "2026-09-04",
           "author": "中国人大网",
           "category": [
             "其他"
@@ -8125,85 +8092,16 @@
         }
       },
       {
-        "link": "Laws/P7/JM/jmbycfzy",
-        "frontmatter": {
-          "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为工作流程指引",
-          "shortTitle": "江门轻微违法不予处罚指引",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "category": [
-            "自由裁量"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmclb",
-        "frontmatter": {
-          "title": "江门市生态环境违法行为行政处罚自由裁量权裁量标准参照表",
-          "shortTitle": "江门行政处罚裁量表",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "2",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmsssgdssthjxzcfzyclqgdxz",
-        "frontmatter": {
-          "title": "江门市实施《广东省生态环境行政处罚自由裁量权规定》细则",
-          "shortTitle": "江门实施省裁量权规定细则",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ],
-          "rules": "16"
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmssthjyfbyxzcfdqwhjwfxwqd",
+        "link": "Laws/P7/JM/jmbfqd",
         "frontmatter": {
           "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为清单",
           "shortTitle": "江门轻微违法不予处罚清单",
-          "date": "2025-05-15",
+          "date": "2027-02-01",
           "author": "江门市生态环境局",
           "order": "3",
           "category": [
             "自由裁量",
             "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmwfqydqcnzy",
-        "frontmatter": {
-          "title": "江门市生态环境违法企业主动公开道歉承诺工作指引",
-          "shortTitle": "江门违法企业道歉承诺指引",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "category": [
-            "自由裁量"
           ],
           "tags": [
             "江门",
@@ -8833,7 +8731,8 @@
           "date": "第1052~1242条",
           "order": "6",
           "category": [
-            "生态环境法典"
+            "生态环境法典",
+            "<i class=\"bi bi-shield-shaded\"></i>"
           ],
           "tags": [
             "执法"
@@ -8994,6 +8893,97 @@
         }
       }
     ],
+    "<i class=\"bi bi-shield-shaded\"></i>": [
+      {
+        "link": "Laws/P1/CODE/sthjfd-P5",
+        "frontmatter": {
+          "title": "第五编  法律责任和附则",
+          "shortTitle": "第五编  法律责任和附则",
+          "date": "第1052~1242条",
+          "order": "6",
+          "category": [
+            "生态环境法典",
+            "<i class=\"bi bi-shield-shaded\"></i>"
+          ],
+          "tags": [
+            "执法"
+          ],
+          "rules": "1052-1242"
+        }
+      },
+      {
+        "link": "Laws/P1/Others/zhrmghgxzcff",
+        "frontmatter": {
+          "title": "中华人民共和国行政处罚法",
+          "shortTitle": "行政处罚法",
+          "date": "2021-07-15",
+          "author": "全国人民代表大会",
+          "order": "2",
+          "category": [
+            "其他法律",
+            "<i class=\"bi bi-shield-shaded\"></i>"
+          ],
+          "tags": [
+            "执法"
+          ],
+          "rules": "86"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/sthjxzcfbf",
+        "frontmatter": {
+          "title": "生态环境行政处罚办法",
+          "shortTitle": "生态环境行政处罚办法",
+          "date": "2023-07-01",
+          "author": "生态环境部",
+          "order": "1",
+          "category": [
+            "生态环境部规章",
+            "<i class=\"bi bi-shield-shaded\"></i>"
+          ],
+          "tags": [
+            "执法"
+          ],
+          "rules": "92"
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026",
+        "frontmatter": {
+          "title": "广东省生态环境行政处罚罚款金额裁量表（2026年版）",
+          "shortTitle": "广东行政处罚裁量表",
+          "date": "2026-11-06",
+          "author": "广东省生态环境厅",
+          "order": "2",
+          "category": [
+            "自由裁量",
+            "<i class=\"bi bi-shield-shaded\"></i>"
+          ],
+          "tags": [
+            "粤",
+            "执法"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/JM/jmbfqd",
+        "frontmatter": {
+          "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为清单",
+          "shortTitle": "江门轻微违法不予处罚清单",
+          "date": "2027-02-01",
+          "author": "江门市生态环境局",
+          "order": "3",
+          "category": [
+            "自由裁量",
+            "<i class=\"bi bi-shield-shaded\"></i>"
+          ],
+          "tags": [
+            "江门",
+            "执法"
+          ]
+        }
+      }
+    ],
     "生态环境法律": [
       {
         "link": "Laws/P1/EE/zhrmghgcyf",
@@ -9025,6 +9015,22 @@
             "生态保护"
           ],
           "rules": "47"
+        }
+      },
+      {
+        "link": "Laws/P1/EE/zhrmghggdbhhzltsf",
+        "frontmatter": {
+          "title": "中华人民共和国耕地保护和质量提升法",
+          "shortTitle": "耕地保护和质量提升法",
+          "date": "2027-01-01",
+          "author": "全国人民代表大会常务委员会",
+          "category": [
+            "生态环境法律"
+          ],
+          "tags": [
+            "生态保护"
+          ],
+          "rules": "72"
         }
       },
       {
@@ -9176,7 +9182,7 @@
         "frontmatter": {
           "title": "中华人民共和国水法",
           "shortTitle": "水法",
-          "date": "2016-09-01",
+          "date": "2027-03-22",
           "author": "全国人民代表大会常务委员会",
           "category": [
             "生态环境法律"
@@ -9184,7 +9190,7 @@
           "tags": [
             "生态保护"
           ],
-          "rules": "82"
+          "rules": "102"
         }
       },
       {
@@ -9470,154 +9476,6 @@
         }
       }
     ],
-    "<i class=\"bi bi-shield-shaded\"></i>": [
-      {
-        "link": "Laws/P1/Others/zhrmghgxzcff",
-        "frontmatter": {
-          "title": "中华人民共和国行政处罚法",
-          "shortTitle": "行政处罚法",
-          "date": "2021-07-15",
-          "author": "全国人民代表大会",
-          "order": "2",
-          "category": [
-            "其他法律",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "执法"
-          ],
-          "rules": "86"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/sthjxzcfbf",
-        "frontmatter": {
-          "title": "生态环境行政处罚办法",
-          "shortTitle": "生态环境行政处罚办法",
-          "date": "2023-07-01",
-          "author": "生态环境部",
-          "order": "1",
-          "category": [
-            "生态环境部规章",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "执法"
-          ],
-          "rules": "92"
-        }
-      },
-      {
-        "link": "Laws/P7/GD/gdbycfml",
-        "frontmatter": {
-          "title": "广东省生态环境不予行政处罚的轻微违法行为目录",
-          "shortTitle": "广东轻微违法不予处罚目录",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "3",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/GD/gdclb",
-        "frontmatter": {
-          "title": "广东省生态环境违法行为行政处罚罚款金额裁量表",
-          "shortTitle": "广东行政处罚裁量表",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "2",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/GD/gdssthjxzcfzyclqgd",
-        "frontmatter": {
-          "title": "广东省生态环境行政处罚自由裁量权规定",
-          "shortTitle": "广东自由裁量权规定",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ],
-          "rules": "25"
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmclb",
-        "frontmatter": {
-          "title": "江门市生态环境违法行为行政处罚自由裁量权裁量标准参照表",
-          "shortTitle": "江门行政处罚裁量表",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "2",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmsssgdssthjxzcfzyclqgdxz",
-        "frontmatter": {
-          "title": "江门市实施《广东省生态环境行政处罚自由裁量权规定》细则",
-          "shortTitle": "江门实施省裁量权规定细则",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ],
-          "rules": "16"
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmssthjyfbyxzcfdqwhjwfxwqd",
-        "frontmatter": {
-          "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为清单",
-          "shortTitle": "江门轻微违法不予处罚清单",
-          "date": "2025-05-15",
-          "author": "江门市生态环境局",
-          "order": "3",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      }
-    ],
     "生态环境行政法规": [
       {
         "link": "Laws/P2/EE/bywswsysswaqgltl",
@@ -9761,29 +9619,13 @@
           "date": "2009-10-01",
           "author": "国务院",
           "category": [
-            "生态环境行政法规"
+            "生态环境行政法规",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
             "规划和分区管控"
           ],
           "rules": "36"
-        }
-      },
-      {
-        "link": "Laws/P2/EE/jsxmhjbhgltl",
-        "frontmatter": {
-          "title": "建设项目环境保护管理条例",
-          "date": "2017-07-16",
-          "author": "国务院",
-          "order": "1",
-          "category": [
-            "生态环境行政法规",
-            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
-          ],
-          "tags": [
-            "环评"
-          ],
-          "rules": "30"
         }
       },
       {
@@ -9860,7 +9702,8 @@
             "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
-            "监测"
+            "监测",
+            "自行监测"
           ],
           "rules": "49"
         }
@@ -9976,20 +9819,19 @@
     ],
     "<i class=\"bi bi-file-earmark-text-fill\"></i>": [
       {
-        "link": "Laws/P2/EE/jsxmhjbhgltl",
+        "link": "Laws/P2/EE/ghhjyxpjtl",
         "frontmatter": {
-          "title": "建设项目环境保护管理条例",
-          "date": "2017-07-16",
+          "title": "规划环境影响评价条例",
+          "date": "2009-10-01",
           "author": "国务院",
-          "order": "1",
           "category": [
             "生态环境行政法规",
             "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
-            "环评"
+            "规划和分区管控"
           ],
-          "rules": "30"
+          "rules": "36"
         }
       },
       {
@@ -10021,7 +9863,8 @@
             "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
-            "监测"
+            "监测",
+            "自行监测"
           ],
           "rules": "49"
         }
@@ -10040,6 +9883,39 @@
             "养殖"
           ],
           "rules": "44"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/pwdwzxjcglbf",
+        "frontmatter": {
+          "title": "排污单位自行监测管理办法",
+          "date": "2027-02-01",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部规章",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
+          ],
+          "tags": [
+            "自行监测"
+          ],
+          "rules": "35"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/rhpwkjdglbf",
+        "frontmatter": {
+          "title": "入河排污口监督管理办法",
+          "shortTitle": "入河排污口监督管理办法",
+          "date": "2025-01-01",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部规章",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
+          ],
+          "tags": [
+            "水"
+          ],
+          "rules": "40"
         }
       }
     ],
@@ -10360,33 +10236,18 @@
         }
       },
       {
-        "link": "Laws/P4/1MEE/dzfwwrhjfzglbf",
-        "frontmatter": {
-          "title": "电子废物污染环境防治管理办法",
-          "date": "2008-02-01",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "危险废物"
-          ],
-          "rules": "26"
-        }
-      },
-      {
         "link": "Laws/P4/1MEE/fqdqdzcpclzgxkglbf",
         "frontmatter": {
           "title": "废弃电器电子产品处理资格许可管理办法",
           "date": "2011-01-01",
-          "author": "原环境保护部",
+          "author": "生态环境部",
           "category": [
             "生态环境部规章"
           ],
           "tags": [
             "危险废物"
           ],
-          "rules": "27"
+          "rules": "21"
         }
       },
       {
@@ -10417,21 +10278,6 @@
             "放射性"
           ],
           "rules": "47"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/gjjzrbhqjdjcbf",
-        "frontmatter": {
-          "title": "国家级自然保护区监督检查办法",
-          "date": "2006-12-01",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "生态保护"
-          ],
-          "rules": "22"
         }
       },
       {
@@ -10477,7 +10323,7 @@
           "tags": [
             "执法"
           ],
-          "rules": "22"
+          "rules": "20"
         }
       },
       {
@@ -10495,52 +10341,6 @@
             "行政强制"
           ],
           "rules": "25"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/hjbhzgbmssxzsctczzbf",
-        "frontmatter": {
-          "title": "环境保护主管部门实施限制生产、停产整治办法",
-          "shortTitle": "环保部门实施限制生产、停产整治办法",
-          "date": "2015-01-01",
-          "author": "原环境保护部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "执法"
-          ],
-          "rules": "22"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/hjjcglbf",
-        "frontmatter": {
-          "title": "环境监测管理办法",
-          "date": "2007-09-01",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "监测"
-          ],
-          "rules": "23"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/hjjgzddwmlglbf",
-        "frontmatter": {
-          "title": "环境监管重点单位名录管理办法",
-          "date": "2023-01-01",
-          "author": "生态环境部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "执法"
-          ],
-          "rules": "17"
         }
       },
       {
@@ -10571,36 +10371,6 @@
             "环评"
           ],
           "rules": "13"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/jahyhjgnqglbf",
-        "frontmatter": {
-          "title": "近岸海域环境功能区管理办法",
-          "date": "2010-12-22",
-          "author": "原国家环境保护总局",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "海洋"
-          ],
-          "rules": "20"
-        }
-      },
-      {
-        "link": "Laws/P4/1MEE/jckhbywswjjhjaqglbf",
-        "frontmatter": {
-          "title": "进出口环保用微生物菌剂环境安全管理办法",
-          "date": "2010-05-01",
-          "author": "原环境保护部等",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "生物安全"
-          ],
-          "rules": "36"
         }
       },
       {
@@ -10649,21 +10419,6 @@
         }
       },
       {
-        "link": "Laws/P4/1MEE/jsxmhjyxpjwjfjspgd",
-        "frontmatter": {
-          "title": "建设项目环境影响评价文件分级审批规定",
-          "date": "2009-03-01",
-          "author": "原环境保护部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "环评"
-          ],
-          "rules": "11"
-        }
-      },
-      {
         "link": "Laws/P4/1MEE/jsxmhjyxpjxwzzylzgd",
         "frontmatter": {
           "title": "建设项目环境影响评价行为准则与廉政规定",
@@ -10679,18 +10434,34 @@
         }
       },
       {
-        "link": "Laws/P4/1MEE/nydtrhjglbf",
+        "link": "Laws/P4/1MEE/jsxmsthjyxpjwjfjspgd",
         "frontmatter": {
-          "title": "农用地土壤环境管理办法（试行）",
-          "date": "2017-11-01",
-          "author": "原环境保护部等",
+          "title": "建设项目生态环境影响评价文件分级审批规定",
+          "date": "2009-03-01",
+          "author": "生态环境部",
           "category": [
             "生态环境部规章"
           ],
           "tags": [
-            "土壤"
+            "环评"
           ],
-          "rules": "30"
+          "rules": "10"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/pwdwzxjcglbf",
+        "frontmatter": {
+          "title": "排污单位自行监测管理办法",
+          "date": "2027-02-01",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部规章",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
+          ],
+          "tags": [
+            "自行监测"
+          ],
+          "rules": "35"
         }
       },
       {
@@ -10722,7 +10493,7 @@
           "tags": [
             "信息公开"
           ],
-          "rules": "33"
+          "rules": "32"
         }
       },
       {
@@ -10733,7 +10504,8 @@
           "date": "2025-01-01",
           "author": "生态环境部",
           "category": [
-            "生态环境部规章"
+            "生态环境部规章",
+            "<i class=\"bi bi-file-earmark-text-fill\"></i>"
           ],
           "tags": [
             "水"
@@ -10753,7 +10525,7 @@
           "tags": [
             "监测"
           ],
-          "rules": "20"
+          "rules": "18"
         }
       },
       {
@@ -10785,6 +10557,21 @@
             "监督管理"
           ],
           "rules": "54"
+        }
+      },
+      {
+        "link": "Laws/P4/1MEE/sthjjcjsfwjgglbf",
+        "frontmatter": {
+          "title": "生态环境监测技术服务机构管理办法",
+          "date": "2027-02-01",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部规章"
+          ],
+          "tags": [
+            "监测"
+          ],
+          "rules": "22"
         }
       },
       {
@@ -10927,21 +10714,6 @@
         }
       },
       {
-        "link": "Laws/P4/1MEE/wryzdjkssxcjdjcbf",
-        "frontmatter": {
-          "title": "污染源自动监控设施现场监督检查办法",
-          "date": "2012-04-01",
-          "author": "原环境保护部",
-          "category": [
-            "生态环境部规章"
-          ],
-          "tags": [
-            "监测"
-          ],
-          "rules": "29"
-        }
-      },
-      {
         "link": "Laws/P4/1MEE/wsqtzyjpjyglbf",
         "frontmatter": {
           "title": "温室气体自愿减排交易管理办法（试行）",
@@ -10954,7 +10726,7 @@
           "tags": [
             "绿色低碳"
           ],
-          "rules": "51"
+          "rules": "50"
         }
       },
       {
@@ -11006,7 +10778,7 @@
         "link": "Laws/P4/1MEE/xhxwzhjgldjbf",
         "frontmatter": {
           "title": "新化学物质环境管理登记办法",
-          "date": "2021-01-01",
+          "date": "2026-10-24",
           "author": "生态环境部",
           "category": [
             "生态环境部规章"
@@ -11014,7 +10786,7 @@
           "tags": [
             "化学物质"
           ],
-          "rules": "55"
+          "rules": "48"
         }
       },
       {
@@ -11390,6 +11162,21 @@
           "tags": [
             "其他"
           ]
+        }
+      },
+      {
+        "link": "Laws/P4/2MEEOthers/sxzzflbf",
+        "frontmatter": {
+          "title": "射线装置分类办法",
+          "date": "2026-10-15",
+          "author": "生态环境部",
+          "category": [
+            "生态环境部其他规定"
+          ],
+          "tags": [
+            "放射性"
+          ],
+          "rules": "39"
         }
       },
       {
@@ -12191,7 +11978,7 @@
     ],
     "名录": [
       {
-        "link": "Laws/P5/dzssgsbzdml",
+        "link": "Laws/P5/dzssgsbzdml2024",
         "frontmatter": {
           "title": "低噪声施工设备指导名录（2024年版）",
           "shortTitle": "低噪声施工设备指导名录",
@@ -12221,7 +12008,7 @@
         }
       },
       {
-        "link": "Laws/P5/gdsxjyscsyyssybhqml",
+        "link": "Laws/P5/gdsxjyscsyyssybhqml2023",
         "frontmatter": {
           "title": "广东省县级以上城市饮用水水源保护区名录（2023年）",
           "shortTitle": "广东饮用水水源保护区名录",
@@ -12237,7 +12024,7 @@
         }
       },
       {
-        "link": "Laws/P5/gdwrypwxkflglml",
+        "link": "Laws/P5/gdwrypwxkflglml2019",
         "frontmatter": {
           "title": "固定污染源排污许可分类管理名录（2019年版）",
           "shortTitle": "排污许可分类名录",
@@ -12254,7 +12041,7 @@
         }
       },
       {
-        "link": "Laws/P5/gjwxfwml",
+        "link": "Laws/P5/gjwxfwml2025",
         "frontmatter": {
           "title": "国家危险废物名录（2025年版）",
           "shortTitle": "危险废物名录",
@@ -12295,8 +12082,7 @@
           "date": "2017-03-27",
           "author": "原环境保护部办公厅",
           "category": [
-            "名录",
-            "<i class=\"bi bi-table\"></i>"
+            "名录"
           ],
           "tags": [
             "大气"
@@ -12304,7 +12090,7 @@
         }
       },
       {
-        "link": "Laws/P5/hjbhzhml",
+        "link": "Laws/P5/hjbhzhml2021",
         "frontmatter": {
           "title": "环境保护综合名录（2021年版）",
           "shortTitle": "环保综合名录",
@@ -12319,11 +12105,11 @@
         }
       },
       {
-        "link": "Laws/P5/jsxmhjyxpjflglml",
+        "link": "Laws/P5/jsxmsthjyxpjflglml2027",
         "frontmatter": {
-          "title": "建设项目环境影响评价分类管理名录（2021年版）",
+          "title": "建设项目生态环境影响评价分类管理名录（2027年版）",
           "shortTitle": "建设项目环评分类名录",
-          "date": "2021-01-01",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "order": "1",
           "category": [
@@ -12336,7 +12122,7 @@
         }
       },
       {
-        "link": "Laws/P5/wxfwpcglqd",
+        "link": "Laws/P5/wxfwpcglqd2026",
         "frontmatter": {
           "title": "危险废物排除管理清单（2026年版）",
           "shortTitle": "危险废物排除管理清单",
@@ -12385,7 +12171,7 @@
         }
       },
       {
-        "link": "Laws/P5/ylfwflml",
+        "link": "Laws/P5/ylfwflml2021",
         "frontmatter": {
           "title": "医疗废物分类目录（2021年版）",
           "shortTitle": "医疗废物分类目录",
@@ -12400,14 +12186,32 @@
         }
       },
       {
+        "link": "Laws/P5/yxkzhxpml",
+        "frontmatter": {
+          "title": "优先控制化学品名录",
+          "shortTitle": "优先控制化学品名录",
+          "date": "2025-12-25",
+          "author": "生态环境部等",
+          "order": "9",
+          "category": [
+            "名录"
+          ],
+          "tags": [
+            "化学物质"
+          ]
+        }
+      },
+      {
         "link": "Laws/P5/zdgkxwrwqd",
         "frontmatter": {
           "title": "重点管控新污染物清单（2023年版）",
           "shortTitle": "重点管控新污染物清单",
           "date": "2023-03-01",
-          "author": "生态环境部",
+          "author": "生态环境部等",
+          "order": "8",
           "category": [
-            "名录"
+            "名录",
+            "<i class=\"bi bi-table\"></i>"
           ],
           "tags": [
             "化学物质"
@@ -12449,7 +12253,7 @@
     ],
     "<i class=\"bi bi-table\"></i>": [
       {
-        "link": "Laws/P5/gdwrypwxkflglml",
+        "link": "Laws/P5/gdwrypwxkflglml2019",
         "frontmatter": {
           "title": "固定污染源排污许可分类管理名录（2019年版）",
           "shortTitle": "排污许可分类名录",
@@ -12466,7 +12270,7 @@
         }
       },
       {
-        "link": "Laws/P5/gjwxfwml",
+        "link": "Laws/P5/gjwxfwml2025",
         "frontmatter": {
           "title": "国家危险废物名录（2025年版）",
           "shortTitle": "危险废物名录",
@@ -12500,27 +12304,11 @@
         }
       },
       {
-        "link": "Laws/P5/gwrrlml",
+        "link": "Laws/P5/jsxmsthjyxpjflglml2027",
         "frontmatter": {
-          "title": "高污染燃料目录",
-          "shortTitle": "高污染燃料目录",
-          "date": "2017-03-27",
-          "author": "原环境保护部办公厅",
-          "category": [
-            "名录",
-            "<i class=\"bi bi-table\"></i>"
-          ],
-          "tags": [
-            "大气"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P5/jsxmhjyxpjflglml",
-        "frontmatter": {
-          "title": "建设项目环境影响评价分类管理名录（2021年版）",
+          "title": "建设项目生态环境影响评价分类管理名录（2027年版）",
           "shortTitle": "建设项目环评分类名录",
-          "date": "2021-01-01",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "order": "1",
           "category": [
@@ -12563,6 +12351,23 @@
           ],
           "tags": [
             "水"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P5/zdgkxwrwqd",
+        "frontmatter": {
+          "title": "重点管控新污染物清单（2023年版）",
+          "shortTitle": "重点管控新污染物清单",
+          "date": "2023-03-01",
+          "author": "生态环境部等",
+          "order": "8",
+          "category": [
+            "名录",
+            "<i class=\"bi bi-table\"></i>"
+          ],
+          "tags": [
+            "化学物质"
           ]
         }
       },
@@ -12746,31 +12551,171 @@
         }
       }
     ],
-    "自由裁量": [
+    "广东裁量表": [
       {
-        "link": "Laws/P7/GD/gdbycfml",
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P01",
         "frontmatter": {
-          "title": "广东省生态环境不予行政处罚的轻微违法行为目录",
-          "shortTitle": "广东轻微违法不予处罚目录",
-          "date": "2022-01-01",
+          "title": "第一章  违反生态环境监测管理规定",
+          "shortTitle": "第一章  违反生态环境监测管理规定",
+          "date": "§1.1~§1.11",
+          "author": "广东省生态环境厅",
+          "order": "1",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P02",
+        "frontmatter": {
+          "title": "第二章  违反生态环境影响评价管理规定",
+          "shortTitle": "第二章  违反生态环境影响评价管理规定",
+          "date": "§2.1~§2.8",
+          "author": "广东省生态环境厅",
+          "order": "2",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P03",
+        "frontmatter": {
+          "title": "第三章  违反环境保护排污许可管理制度",
+          "shortTitle": "第三章  违反环境保护排污许可管理制度",
+          "date": "§3.1~§3.12",
           "author": "广东省生态环境厅",
           "order": "3",
           "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
+            "广东裁量表"
           ]
         }
       },
       {
-        "link": "Laws/P7/GD/gdclb",
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P04",
         "frontmatter": {
-          "title": "广东省生态环境违法行为行政处罚罚款金额裁量表",
+          "title": "第四章  违反大气污染防治管理制度",
+          "shortTitle": "第四章  违反大气污染防治管理制度",
+          "date": "§4.1~§4.26",
+          "author": "广东省生态环境厅",
+          "order": "4",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P05",
+        "frontmatter": {
+          "title": "第五章  违反水污染防治管理制度",
+          "shortTitle": "第五章  违反水污染防治管理制度",
+          "date": "§5.1~§5.19",
+          "author": "广东省生态环境厅",
+          "order": "5",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P06",
+        "frontmatter": {
+          "title": "第六章  违反土壤污染防治管理制度",
+          "shortTitle": "第六章  违反土壤污染防治管理制度",
+          "date": "§6.1~§6.29",
+          "author": "广东省生态环境厅",
+          "order": "6",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P07",
+        "frontmatter": {
+          "title": "第七章  违反固体废物管理制度",
+          "shortTitle": "第七章  违反固体废物管理制度",
+          "date": "§7.1~§7.25",
+          "author": "广东省生态环境厅",
+          "order": "7",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P08",
+        "frontmatter": {
+          "title": "第八章  违反噪声污染防治管理制度",
+          "shortTitle": "第八章  违反噪声污染防治管理制度",
+          "date": "§8.1~§8.2",
+          "author": "广东省生态环境厅",
+          "order": "8",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P09",
+        "frontmatter": {
+          "title": "第九章  违反辐射污染防治管理制度",
+          "shortTitle": "第九章  违反辐射污染防治管理制度",
+          "date": "§9.1~§9.21",
+          "author": "广东省生态环境厅",
+          "order": "9",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P10",
+        "frontmatter": {
+          "title": "第十章  违反化学物质污染风险管控、电磁辐射和光污染防治规定",
+          "shortTitle": "第十章  违反化学物质污染风险管控、电磁辐射和光污染防治规定",
+          "date": "§10.1~§10.5",
+          "author": "广东省生态环境厅",
+          "order": "10",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P11",
+        "frontmatter": {
+          "title": "第十一章  违反绿色低碳发展管理规定",
+          "shortTitle": "第十一章  违反绿色低碳发展管理规定",
+          "date": "§11.1~§11.3",
+          "author": "广东省生态环境厅",
+          "order": "11",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      },
+      {
+        "link": "Laws/P7/GD/gdclb2026/gdclb2026-P12",
+        "frontmatter": {
+          "title": "第十二章  其他环境违法行为",
+          "shortTitle": "第十二章  其他环境违法行为",
+          "date": "§12.1~§12.12",
+          "author": "广东省生态环境厅",
+          "order": "12",
+          "category": [
+            "广东裁量表"
+          ]
+        }
+      }
+    ],
+    "自由裁量": [
+      {
+        "link": "Laws/P7/GD/gdclb2026",
+        "frontmatter": {
+          "title": "广东省生态环境行政处罚罚款金额裁量表（2026年版）",
           "shortTitle": "广东行政处罚裁量表",
-          "date": "2022-01-01",
+          "date": "2026-11-06",
           "author": "广东省生态环境厅",
           "order": "2",
           "category": [
@@ -12784,104 +12729,16 @@
         }
       },
       {
-        "link": "Laws/P7/GD/gdssthjxzcfzyclqgd",
-        "frontmatter": {
-          "title": "广东省生态环境行政处罚自由裁量权规定",
-          "shortTitle": "广东自由裁量权规定",
-          "date": "2022-01-01",
-          "author": "广东省生态环境厅",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "粤",
-            "执法"
-          ],
-          "rules": "25"
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmbycfzy",
-        "frontmatter": {
-          "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为工作流程指引",
-          "shortTitle": "江门轻微违法不予处罚指引",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "category": [
-            "自由裁量"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmclb",
-        "frontmatter": {
-          "title": "江门市生态环境违法行为行政处罚自由裁量权裁量标准参照表",
-          "shortTitle": "江门行政处罚裁量表",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "2",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmsssgdssthjxzcfzyclqgdxz",
-        "frontmatter": {
-          "title": "江门市实施《广东省生态环境行政处罚自由裁量权规定》细则",
-          "shortTitle": "江门实施省裁量权规定细则",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "order": "1",
-          "category": [
-            "自由裁量",
-            "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ],
-          "rules": "16"
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmssthjyfbyxzcfdqwhjwfxwqd",
+        "link": "Laws/P7/JM/jmbfqd",
         "frontmatter": {
           "title": "江门市生态环境依法不予行政处罚的轻微环境违法行为清单",
           "shortTitle": "江门轻微违法不予处罚清单",
-          "date": "2025-05-15",
+          "date": "2027-02-01",
           "author": "江门市生态环境局",
           "order": "3",
           "category": [
             "自由裁量",
             "<i class=\"bi bi-shield-shaded\"></i>"
-          ],
-          "tags": [
-            "江门",
-            "执法"
-          ]
-        }
-      },
-      {
-        "link": "Laws/P7/JM/jmwfqydqcnzy",
-        "frontmatter": {
-          "title": "江门市生态环境违法企业主动公开道歉承诺工作指引",
-          "shortTitle": "江门违法企业道歉承诺指引",
-          "date": "2023-03-01",
-          "author": "江门市生态环境局",
-          "category": [
-            "自由裁量"
           ],
           "tags": [
             "江门",
@@ -13131,9 +12988,9 @@
       {
         "link": "Laws/P8/xxyxflml",
         "frontmatter": {
-          "title": "现行有效法律目录（311件）",
+          "title": "现行有效法律目录（303件）",
           "shortTitle": "现行有效法律目录",
-          "date": "2026-07-08",
+          "date": "2026-09-04",
           "author": "中国人大网",
           "category": [
             "其他"
@@ -13435,6 +13292,22 @@
           ],
           "tags": [
             "水",
+            "大气"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P1GB/1G/GB-31574-2015",
+        "frontmatter": {
+          "title": "再生铜、铝、铅、锌工业污染物排放标准（GB 31574—2015）",
+          "number": "GB 31574—2015",
+          "shortTitle": "再生铜、铝、铅、锌工业污染物排放标准",
+          "date": "2015-07-01",
+          "author": "原环境保护部",
+          "category": [
+            "大气环境国标"
+          ],
+          "tags": [
             "大气"
           ]
         }
@@ -13751,6 +13624,22 @@
     ],
     "水环境国标": [
       {
+        "link": "Standards/P1GB/2W/GB-13457-2025",
+        "frontmatter": {
+          "title": "屠宰及肉类加工工业水污染物排放标准（GB 13457—2025）",
+          "number": "GB 13457—2025",
+          "shortTitle": "屠宰及肉类工业水污染物排放标准",
+          "date": "2026-01-01",
+          "author": "生态环境部",
+          "category": [
+            "水环境国标"
+          ],
+          "tags": [
+            "水"
+          ]
+        }
+      },
+      {
         "link": "Standards/P1GB/2W/GB-18466-2005",
         "frontmatter": {
           "title": "医疗机构水污染物排放标准（GB 18466—2005）",
@@ -13801,13 +13690,13 @@
         }
       },
       {
-        "link": "Standards/P1GB/2W/GB-19821-2005",
+        "link": "Standards/P1GB/2W/GB-19821-2025",
         "frontmatter": {
-          "title": "啤酒工业污染物排放标准（GB 19821—2005）",
-          "number": "GB 19821—2005",
-          "shortTitle": "啤酒工业污染物排放标准",
-          "date": "2006-01-01",
-          "author": "原国家环境保护总局",
+          "title": "酒类制造业水污染物排放标准（GB 19821—2025）",
+          "number": "GB 19821—2025",
+          "shortTitle": "酒类制造业水污染物排放标准",
+          "date": "2026-01-01",
+          "author": "生态环境部",
           "category": [
             "水环境国标"
           ],
@@ -13917,11 +13806,11 @@
         }
       },
       {
-        "link": "Standards/P1GB/2W/GB-27631-2011",
+        "link": "Standards/P1GB/2W/GB-27632-2011",
         "frontmatter": {
-          "title": "发酵酒精和白酒工业水污染物排放标准（GB 27631—2011）",
-          "number": "GB 27631—2011",
-          "shortTitle": "发酵酒精和白酒工业污水排放标准",
+          "title": "橡胶制品工业污染物排放标准（GB 27632—2011）",
+          "number": "GB 27632—2011",
+          "shortTitle": "橡胶制品工业污染物排放标准",
           "date": "2012-01-01",
           "author": "原环境保护部",
           "category": [
@@ -14001,6 +13890,22 @@
         }
       },
       {
+        "link": "Standards/P1GB/2W/GB-3838.1-2026",
+        "frontmatter": {
+          "title": "饮用水水源地水环境质量标准（GB 3838.1—2026）",
+          "number": "GB 3838.1—2026",
+          "shortTitle": "饮用水水源地水环境质量标准",
+          "date": "2028-01-01",
+          "author": "生态环境部",
+          "category": [
+            "水环境国标"
+          ],
+          "tags": [
+            "水"
+          ]
+        }
+      },
+      {
         "link": "Standards/P1GB/2W/GB-39731-2020",
         "frontmatter": {
           "title": "电子工业水污染物排放标准（GB 39731—2020）",
@@ -14023,6 +13928,22 @@
           "number": "GB 4287—2026",
           "shortTitle": "纺织工业水污染物排放标准",
           "date": "2026-09-01",
+          "author": "生态环境部",
+          "category": [
+            "水环境国标"
+          ],
+          "tags": [
+            "水"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P1GB/2W/GB-46817-2025",
+        "frontmatter": {
+          "title": "食品加工制造业水污染物排放标准（GB 46817—2025）",
+          "number": "GB 46817—2025",
+          "shortTitle": "食品加工制造业水污染物排放标准",
+          "date": "2026-01-01",
           "author": "生态环境部",
           "category": [
             "水环境国标"
@@ -14201,13 +14122,13 @@
         }
       },
       {
-        "link": "Standards/P1GB/4N/GB-12523-2011",
+        "link": "Standards/P1GB/4N/GB-12523-2025",
         "frontmatter": {
-          "title": "建筑施工场界环境噪声排放标准（GB 12523—2011）",
-          "number": "GB 12523—2011",
+          "title": "建筑施工噪声排放标准（GB 12523—2025）",
+          "number": "GB 12523—2025",
           "shortTitle": "建筑施工噪声排放标准",
-          "date": "2012-07-01",
-          "author": "原环境保护部",
+          "date": "2026-01-01",
+          "author": "生态环境部",
           "category": [
             "环境噪声国标"
           ],
@@ -14260,6 +14181,23 @@
             "环境噪声国标"
           ],
           "tags": [
+            "移动源"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P1GB/4N/GB-48334-2026",
+        "frontmatter": {
+          "title": "城市轨道交通噪声排放标准（第一阶段）（GB 48334—2026）",
+          "number": "GB 48334—2026",
+          "shortTitle": "城市轨道交通噪声排放标准",
+          "date": "2027-01-01",
+          "author": "生态环境部",
+          "category": [
+            "环境噪声国标"
+          ],
+          "tags": [
+            "噪声",
             "移动源"
           ]
         }
@@ -15449,6 +15387,22 @@
         }
       },
       {
+        "link": "Standards/P3HJ/2PP/HJ-1123-2020",
+        "frontmatter": {
+          "title": "排污许可证申请与核发技术规范  制鞋工业（HJ 1123—2020）",
+          "number": "HJ 1123—2020",
+          "shortTitle": "排污证核发  制鞋工业",
+          "date": "2020-03-27",
+          "author": "生态环境部",
+          "category": [
+            "排污许可规范"
+          ],
+          "tags": [
+            "排污许可"
+          ]
+        }
+      },
+      {
         "link": "Standards/P3HJ/2PP/HJ-1200-2021",
         "frontmatter": {
           "title": "排污许可证申请与核发技术规范  工业固体废物（试行）（HJ 1200—2021）",
@@ -15533,12 +15487,12 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-847-2017",
+        "link": "Standards/P3HJ/2PP/HJ-846-2026",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  水泥工业（HJ 847—2017）",
-          "number": "HJ 847—2017",
-          "shortTitle": "排污证核发  水泥工业",
-          "date": "2017-07-27",
+          "title": "排污许可证申请与核发技术规范  钢铁工业（HJ 846—2026）",
+          "number": "HJ 846—2026",
+          "shortTitle": "排污证核发  钢铁工业",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -15549,12 +15503,28 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-853-2017",
+        "link": "Standards/P3HJ/2PP/HJ-847-2017",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  石化工业（HJ 853—2017）",
-          "number": "HJ 853—2017",
+          "title": "排污许可证申请与核发技术规范  水泥工业（HJ 847—2017）",
+          "number": "HJ 847—2017",
+          "shortTitle": "排污证核发  水泥工业",
+          "date": "2017-07-27",
+          "author": "原环境保护部",
+          "category": [
+            "排污许可规范"
+          ],
+          "tags": [
+            "排污许可"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P3HJ/2PP/HJ-853-2026",
+        "frontmatter": {
+          "title": "排污许可证申请与核发技术规范  石化工业（HJ 853—2026）",
+          "number": "HJ 853—2026",
           "shortTitle": "排污证核发  石化工业",
-          "date": "2017-08-22",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -15571,7 +15541,7 @@
           "number": "HJ 855—2017",
           "shortTitle": "排污证核发  电镀工业",
           "date": "2017-09-18",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -15587,7 +15557,7 @@
           "number": "HJ 856—2017",
           "shortTitle": "排污证核发  平板玻璃",
           "date": "2017-09-12",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -15603,7 +15573,7 @@
           "number": "HJ 859.1—2017",
           "shortTitle": "排污证核发  制革工业",
           "date": "2017-09-29",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -15635,7 +15605,7 @@
           "number": "HJ 861—2017",
           "shortTitle": "排污证核发  纺织印染",
           "date": "2017-09-29",
-          "author": "生态环境部",
+          "author": "原环境保护部",
           "category": [
             "排污许可规范"
           ],
@@ -15695,12 +15665,12 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-953-2018",
+        "link": "Standards/P3HJ/2PP/HJ-953.2-2026",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  锅炉（HJ 953—2018）",
-          "number": "HJ 953—2018",
+          "title": "排污许可证申请与核发技术规范  锅炉（HJ 953.2—2026）",
+          "number": "HJ 953.2—2026",
           "shortTitle": "排污证核发  锅炉",
-          "date": "2018-07-31",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -15743,12 +15713,12 @@
         }
       },
       {
-        "link": "Standards/P3HJ/2PP/HJ-971-2018",
+        "link": "Standards/P3HJ/2PP/HJ-971-2026",
         "frontmatter": {
-          "title": "排污许可证申请与核发技术规范  汽车制造业（HJ 971—2018）",
-          "number": "HJ 971—2018",
+          "title": "排污许可证申请与核发技术规范  汽车制造业（HJ 971—2026）",
+          "number": "HJ 971—2026",
           "shortTitle": "排污证核发  汽车制造",
-          "date": "2018-09-28",
+          "date": "2027-01-01",
           "author": "生态环境部",
           "category": [
             "排污许可规范"
@@ -16250,6 +16220,22 @@
           "number": "HJ 212—2025",
           "shortTitle": "自动监测数据传输要求",
           "date": "2026-01-01",
+          "author": "生态环境部",
+          "category": [
+            "监测技术规范"
+          ],
+          "tags": [
+            "监测"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P3HJ/4MT/HJ-355-2019",
+        "frontmatter": {
+          "title": "水污染源在线监测系统（CODCr、NH3-N 等）运行技术规范（HJ 355—2019）",
+          "number": "HJ 355—2019",
+          "shortTitle": "水污染源在线监测系统技术规范",
+          "date": "2020-03-24",
           "author": "生态环境部",
           "category": [
             "监测技术规范"
@@ -16814,6 +16800,22 @@
           "number": "HJ 848—2017",
           "shortTitle": "自行监测指南  水泥工业",
           "date": "2017-11-01",
+          "author": "原环境保护部",
+          "category": [
+            "自行监测指南"
+          ],
+          "tags": [
+            "自行监测"
+          ]
+        }
+      },
+      {
+        "link": "Standards/P3HJ/5SMT/HJ-878-2017",
+        "frontmatter": {
+          "title": "排排污单位自行监测技术指南  钢铁工业及炼焦化学工业（HJ 878—2017）",
+          "number": "HJ 878—2017",
+          "shortTitle": "自行监测指南  钢铁及炼焦化学",
+          "date": "2018-01-01",
           "author": "原环境保护部",
           "category": [
             "自行监测指南"
